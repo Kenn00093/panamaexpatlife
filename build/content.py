@@ -466,6 +466,7 @@ PAGES = [
 },
 
 # ---------------------------------------------------------------- WHERE TO STAY (draft, no hotel links yet)
+# AFFILIATE: GetYourGuide (direct, partner_id FSCTQJQ) tour links added Nov 2026.
 {
 "slug": "where-to-stay",
 "title": "Where to Stay on a Panama Scouting Trip, Region by Region | Panama Expat Life",
@@ -490,6 +491,7 @@ PAGES = [
   <li><strong>Costa del Este</strong> and <strong>Punta Pacifica</strong> show modern high-rise living near the main private hospitals. They are quieter at street level and you'll mostly drive or take taxis.</li>
 </ul>
 <p><strong>Test while you're there:</strong> rush-hour traffic, the drive to the hospital you'd use, and an evening walk around the neighbourhood.</p>
+<p><strong>Worth a day off the checklist:</strong> a <a href="https://www.getyourguide.com/panama-city-l811/panama-canal-tour-agua-clara-gatun-locks-t443749/?partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">Panama Canal tour to the Agua Clara locks</a>, a <a href="https://www.getyourguide.com/s/?q=San%20Blas&amp;partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">San Blas islands day trip</a>, or browse <a href="https://www.getyourguide.com/panama-city-l811/?partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">other Panama City tours on GetYourGuide</a>.</p>
 
 <h2 id="pacific-beaches">Pacific beaches</h2>
 <p>The beach towns about an hour or so west of the city along the Pan-American Highway are among the driest parts of the country and have the largest beach expat community.</p>
@@ -509,6 +511,7 @@ PAGES = [
   <li><strong>Volc&aacute;n</strong> and <strong>Cerro Punta</strong> are quieter, cooler and more agricultural. Spend a night or two if Boquete feels too busy.</li>
 </ul>
 <p><strong>Test while you're there:</strong> the wind and rain in the season you visit, the drive down to David for hospitals and big shops, and how your clothes and home would cope with the damp.</p>
+<p><strong>Worth a morning:</strong> a coffee farm tour is the classic Boquete outing. See <a href="https://www.getyourguide.com/s/?q=Boquete&amp;partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">Boquete tours on GetYourGuide</a>.</p>
 
 <h2 id="azuero">Pedas&iacute; and the Azuero Peninsula</h2>
 <p>Traditional Panamanian small towns, surf beaches and a slower pace, about five hours' drive from the city. Fewer expats live here than in Boquete or Coronado, so Spanish matters more.</p>
@@ -521,6 +524,7 @@ PAGES = [
 <h2 id="caribbean">Bocas del Toro</h2>
 <p>Caribbean island living, with water taxis instead of roads for many trips. Stay on <strong>Isla Col&oacute;n</strong>, the main island, to judge services and daily life, then spend a night or two on a quieter island if that's the lifestyle you're after.</p>
 <p><strong>Test while you're there:</strong> how you'd get groceries, healthcare and flights to the city, and the wetter weather, which can come in any month.</p>
+<p><strong>Worth a day:</strong> a boat tour of the islands and snorkelling spots. See <a href="https://www.getyourguide.com/s/?q=Bocas%20del%20Toro&amp;partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">Bocas del Toro tours on GetYourGuide</a>.</p>
 
 <h2 id="longer-stays">After the scouting trip</h2>
 <p>Spend one to three weeks in each area on your shortlist before you buy. See <a href="/housing/">Housing</a> for how buying works, and what to check if you rent long-term, and our <a href="/free-checklist/">free move checklist</a> for what to do when.</p>
