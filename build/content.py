@@ -66,7 +66,7 @@ PAGES = [
   <li><strong>Split your time between regions.</strong> Two weeks is a sensible minimum. Spend several days in each of your shortlisted areas rather than day-tripping from one base. See <a href="/where-to-stay/">where to stay on your scouting trip</a> for the best base in each region.</li>
   <li><strong>Rent a car once you leave Panama City.</strong> Buses link the main towns, but beach communities, highland villages and the Azuero Peninsula are much easier to compare with your own wheels. Visitors can drive on a valid foreign licence for up to 90 days; carry it with your passport, because police checkpoints are common. See <a href="/renting-a-car/">renting a car in Panama</a> for insurance, tolls and road tips.</li>
   <li><strong>Get travel medical insurance.</strong> Your home health plan covers little or nothing in Panama. See <a href="/travel-insurance/">travel insurance for your scouting trip</a>.</li>
-  <li><strong>Have data from the moment you land.</strong> Setting up a travel eSIM such as <a href="https://airalo.tpx.lu/A0bmF3qo" rel="sponsored nofollow noopener" target="_blank">Airalo</a> (affiliate link) before you fly means maps and messaging work as soon as you leave the airport. Buy a local SIM later if you stay. See <a href="/phones-and-internet/">phones and internet in Panama</a>.</li>
+  <li><strong>Have data from the moment you land.</strong> Setting up a travel eSIM such as <a href="https://airalo.tpx.lu/A0bmF3qo" rel="sponsored nofollow noopener" target="_blank">Airalo</a> before you fly means maps and messaging work as soon as you leave the airport. Buy a local SIM later if you stay. See <a href="/phones-and-internet/">phones and internet in Panama</a>.</li>
   <li><strong>Live an ordinary week.</strong> Do the grocery shop, find the nearest clinic and pharmacy, drive at rush hour and walk around after dark. A normal Tuesday tells you more than a viewpoint.</li>
   <li><strong>Talk to people who live there.</strong> Long-term renters, local business owners and expat groups will tell you what brochures leave out, from water and power cuts to the best time of year.</li>
   <li><strong>Don't sign anything yet.</strong> Use the trip to shortlist towns, meet a lawyer or two and line up a rental for your move. Buying can wait.</li>
@@ -76,7 +76,7 @@ PAGES = [
 <p>We're interviewing people who have made the move to every region of Panama, and adding their lessons here as we go. The themes that come up most often so far:</p>
 <ul>
   <li>Live in an area for a week or more before you buy. People who bought on a first holiday visit often wish they'd compared towns first.</li>
-  <li>Start Spanish lessons before you arrive, even an hour a week. An online tutor on <a href="https://www.italki.com/affshare?ref=af34599678" rel="sponsored nofollow noopener" target="_blank">italki</a> (affiliate link) can be a Latin American teacher who knows the Spanish you will actually hear in Panama.</li>
+  <li>Start Spanish lessons before you arrive, even an hour a week. An online tutor on <a href="https://www.italki.com/affshare?ref=af34599678" rel="sponsored nofollow noopener" target="_blank">italki</a> can be a Latin American teacher who knows the Spanish you will actually hear in Panama.</li>
   <li>Keep a home-country bank account and card open; local banking takes time.</li>
   <li>Build in buffer time for every government process.</li>
 </ul>
@@ -244,6 +244,7 @@ PAGES = [
 </table>
 </div>
 <p>Pre-existing conditions and age limits vary a lot between insurers. An independent broker who works with several companies can compare plans for you at no extra cost.</p>
+<p>For international plans, <a href="https://www.internationalinsurance.com/quote/global-health-plans/?utm_medium=cpl&amp;utm_source=panamaexpatlife&amp;a_bid=dedbdc12" rel="sponsored nofollow noopener" target="_blank">International Citizens Insurance</a> is a US-based broker that compares plans from insurers such as Cigna, GeoBlue, IMG and William Russell and gives free quotes.</p>
 
 <h2 id="hospitals">Where the hospitals are</h2>
 <ul>
@@ -292,7 +293,7 @@ PAGES = [
 <p>Requirements vary by bank and change over time. US citizens may find some banks more cautious because of US reporting rules. Many people find the process easier once they have residency, or with an introduction from their lawyer.</p>
 
 <h2 id="moving-money">Moving money to Panama</h2>
-<p>A traditional international wire works, but bank fees and exchange margins (if you're converting from Canadian dollars, pounds or euros) add up. Specialist currency transfer services such as <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-money" rel="sponsored nofollow noopener" target="_blank">Wise</a> (affiliate link) often offer better rates for larger amounts, such as a property purchase or a residency deposit. Compare the total cost, not just the fee. See <a href="/moving-money/">Moving money to Panama</a> for options, paperwork and how to avoid wire fraud.</p>
+<p>A traditional international wire works, but bank fees and exchange margins (if you're converting from Canadian dollars, pounds or euros) add up. Specialist currency transfer services such as <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-money" rel="sponsored nofollow noopener" target="_blank">Wise</a> often offer better rates for larger amounts, such as a property purchase or a residency deposit. Compare the total cost, not just the fee. See <a href="/moving-money/">Moving money to Panama</a> for options, paperwork and how to avoid wire fraud.</p>
 
 <h2 id="tax">Tax basics</h2>
 <p>Panama uses a territorial tax system: in general, it taxes income earned in Panama, not income from abroad. That doesn't remove obligations at home. US citizens, for example, are taxed on worldwide income wherever they live, and other countries have their own residency rules. Speak to a tax adviser who understands both countries before you move.</p>
@@ -336,7 +337,7 @@ PAGES = [
 
 <h2 id="shipping">Shipping a container: pull it into Panama</h2>
 <p>If you do ship, the way you book it matters. Most people ask a mover at home to <em>push</em> the shipment: the mover hands your goods to a destination agent in Panama you never chose, and that's where surprise charges, customs problems and storage fees at the port tend to appear. The better approach is to have a licensed importer in Panama <em>pull</em> the shipment in, managing customs, the duty exemption paperwork and delivery from this end.</p>
-<p><strong>Our first choice is <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">ContenedorPro</a></strong> (referral link), a licensed Panamanian container importer. They handle:</p>
+<p><strong>Our first choice is <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">ContenedorPro</a></strong>, a licensed Panamanian container importer. They handle:</p>
 <ul>
   <li>Full containers (FCL) and shared containers (LCL) from any port in the world</li>
   <li>Customs clearance by licensed customs brokers</li>
@@ -347,12 +348,12 @@ PAGES = [
 <p class="notice"><strong>Get a free quote:</strong> <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">contenedorpro.com</a> &middot; WhatsApp <a href="https://wa.me/50764588475" rel="noopener">+507 6458-8475</a> &middot; <a href="mailto:info@contenedorpro.com">info@contenedorpro.com</a>. Get your quote before you book anything with a mover at home, and ask what's included door to door.</p>
 
 <h2 id="cars">Bringing a car</h2>
-<p>You can import a vehicle, but duties, shipping and paperwork often make it cheaper to buy in Panama, where most popular models are sold and serviced. If you do want to bring one, <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">ContenedorPro</a> (referral link) handles vehicle imports with the paperwork. Pensionado holders have historically had vehicle import benefits; check the current terms before deciding.</p>
+<p>You can import a vehicle, but duties, shipping and paperwork often make it cheaper to buy in Panama, where most popular models are sold and serviced. If you do want to bring one, <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">ContenedorPro</a> handles vehicle imports with the paperwork. Pensionado holders have historically had vehicle import benefits; check the current terms before deciding.</p>
 <p>Visitors can usually drive on a valid foreign licence for a limited period (commonly 90 days); residents need to switch to a Panamanian licence.</p>
 
 <h2 id="online-shopping">Shopping online from the US</h2>
 <p>There's no home postal delivery in Panama as North Americans know it. Most expats use a local mailbox and courier company that gives you a Miami address: you order from Amazon or other US shops, the parcels are flown down together and delivered or held for pickup in Panama. Customs duty and 7% sales tax can apply to larger orders, so ask how your mailbox company charges.</p>
-<p>If you'd rather not route everything through Miami, a package forwarder such as <a href="https://www.shipito.com/?id_affiliate=25049" rel="sponsored nofollow noopener" target="_blank">Shipito</a> (affiliate link) gives you a free US address at its own warehouse and ships your parcels internationally by courier straight to your address in Panama. It's useful for shops that won't deliver to a mailbox company, or for combining several orders into one box. Compare the shipping cost with a local mailbox service before you choose.</p>
+<p>If you'd rather not route everything through Miami, a package forwarder such as <a href="https://www.shipito.com/?id_affiliate=25049" rel="sponsored nofollow noopener" target="_blank">Shipito</a> gives you a free US address at its own warehouse and ships your parcels internationally by courier straight to your address in Panama. It's useful for shops that won't deliver to a mailbox company, or for combining several orders into one box. Compare the shipping cost with a local mailbox service before you choose.</p>
 """,
 "faq": [
 ("Can I bring my dog to Panama?",
@@ -552,7 +553,7 @@ PAGES = [
   <li><strong>Collision damage cover</strong> for the rental car itself is where your credit card may help. Ask your card issuer for a letter confirming the cover applies in Panama and bring it with you. Expect a larger hold on your card if you decline the company's own cover.</li>
   <li><strong>Read what's excluded.</strong> Tires, glass and the underside of the car are often excluded unless you buy extra cover.</li>
 </ul>
-<p>To compare companies at Tocumen and around the country in one search, try a car rental booking site such as <a href="https://www.discovercars.com/?a_aid=panamaexpatlife" rel="sponsored nofollow noopener" target="_blank">DiscoverCars</a>, <a href="https://economybookings.tpx.lu/PffIAzlP" rel="sponsored nofollow noopener" target="_blank">EconomyBookings</a> or <a href="https://qeeq.tpx.lu/uiJkN7pL" rel="sponsored nofollow noopener" target="_blank">QEEQ</a> (affiliate links). Before you book, check whether the price includes Panama's mandatory liability insurance, and read the deposit and cancellation terms for the company you choose.</p>
+<p>To compare companies at Tocumen and around the country in one search, try a car rental booking site such as <a href="https://www.discovercars.com/?a_aid=panamaexpatlife" rel="sponsored nofollow noopener" target="_blank">DiscoverCars</a>, <a href="https://economybookings.tpx.lu/PffIAzlP" rel="sponsored nofollow noopener" target="_blank">EconomyBookings</a> or <a href="https://qeeq.tpx.lu/uiJkN7pL" rel="sponsored nofollow noopener" target="_blank">QEEQ</a>. Before you book, check whether the price includes Panama's mandatory liability insurance, and read the deposit and cancellation terms for the company you choose.</p>
 
 <h2 id="what-you-need">What you need to rent</h2>
 <ul>
@@ -625,7 +626,7 @@ PAGES = [
   <li><strong>Trip length and age limits.</strong> Make sure the policy covers your whole trip, including any extension, and check age limits on credit card travel insurance, which are often lower than people expect.</li>
   <li><strong>Trip cancellation and interruption</strong> are optional. They're worth considering if you've prepaid flights and rentals you can't get back.</li>
 </ul>
-<p>One option to compare is <a href="https://safetywing.com/nomad-insurance?referenceID=26645558&amp;utm_source=26645558&amp;utm_medium=Ambassador" rel="sponsored nofollow noopener" target="_blank">SafetyWing Nomad Insurance</a> (affiliate link), which is built for longer trips and can be bought for as long as you need. Check its medical limit, age limits and pre-existing condition rules against the list above before you buy.</p>
+<p>One option to compare is <a href="https://safetywing.com/nomad-insurance?referenceID=26645558&amp;utm_source=26645558&amp;utm_medium=Ambassador" rel="sponsored nofollow noopener" target="_blank">SafetyWing Nomad Insurance</a>, which is built for longer trips and can be bought for as long as you need. Check its medical limit, age limits and pre-existing condition rules against the list above before you buy.</p>
 <!-- AFFILIATE: VisitorsCoverage / Insubuy comparison link -->
 
 <h2 id="when-to-buy">When to buy</h2>
@@ -669,7 +670,7 @@ PAGES = [
     <tr><th scope="row">Credit card</th><td>Everyday spending in cities</td><td>Foreign transaction fees on many cards</td></tr>
   </tbody>
 </table>
-<p>To see what a specialist service would charge, get a quote from <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-moving-money" rel="sponsored nofollow noopener" target="_blank">Wise</a> (affiliate link): it shows the exchange rate, the fee and exactly how many US dollars will arrive before you send anything, so you can compare it with your bank's quote for the same amount. Check the transfer limits for your currency and let your lawyer or the receiving bank know the money is coming.</p>
+<p>To see what a specialist service would charge, get a quote from <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-moving-money" rel="sponsored nofollow noopener" target="_blank">Wise</a>: it shows the exchange rate, the fee and exactly how many US dollars will arrive before you send anything, so you can compare it with your bank's quote for the same amount. Check the transfer limits for your currency and let your lawyer or the receiving bank know the money is coming.</p>
 <!-- AFFILIATE: Xe link (Impact) once approved, "compare a specialist transfer service" -->
 
 <h2 id="paperwork">Source-of-funds paperwork</h2>
@@ -695,7 +696,7 @@ PAGES = [
 <ul>
   <li><strong>Keep your home bank accounts open.</strong> You'll need them for pensions, taxes and paying bills at home.</li>
   <li><strong>Carry a card with no foreign transaction fees</strong> and tell your bank you're in Panama.</li>
-  <li><strong>Consider a multi-currency account</strong> if you still have income or bills in your home currency. A service such as <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-moving-money-everyday" rel="sponsored nofollow noopener" target="_blank">Wise</a> (affiliate link) lets you hold both currencies, convert when the rate suits you and spend in dollars with its card.</li>
+  <li><strong>Consider a multi-currency account</strong> if you still have income or bills in your home currency. A service such as <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-moving-money-everyday" rel="sponsored nofollow noopener" target="_blank">Wise</a> lets you hold both currencies, convert when the rate suits you and spend in dollars with its card.</li>
   <li><strong>Carry small bills.</strong> Many small shops can't change a $50 or $100 note, and cash is still common outside Panama City.</li>
 </ul>
 """,
@@ -720,7 +721,7 @@ PAGES = [
 "lead": "For a scouting trip, a travel eSIM gives you data the moment you land. Once you're living here, a local prepaid or postpaid plan from Panama's two mobile carriers, Tigo and +M&oacute;vil, is cheaper. In cities you can get fibre or cable internet at home; in rural areas, Starlink is an option.",
 "body": """
 <h2 id="esim">Scouting trip: a travel eSIM</h2>
-<p>An eSIM is set up on your phone before you leave, so you have maps, ride-hailing and WhatsApp as soon as you land, without hunting for a SIM shop. Check that your phone is unlocked and supports eSIM, buy a Panama plan from a provider such as <a href="https://airalo.tpx.lu/A0bmF3qo" rel="sponsored nofollow noopener" target="_blank">Airalo</a> or <a href="https://saily.tpx.lu/zDFW3eir" rel="sponsored nofollow noopener" target="_blank">Saily</a> or <a href="https://yesim.tpx.lu/NQFbMTrZ" rel="sponsored nofollow noopener" target="_blank">Yesim</a> (affiliate links) before you fly, and switch it on when you arrive. Keep your home SIM active for bank security codes sent by text.</p>
+<p>An eSIM is set up on your phone before you leave, so you have maps, ride-hailing and WhatsApp as soon as you land, without hunting for a SIM shop. Check that your phone is unlocked and supports eSIM, buy a Panama plan from a provider such as <a href="https://airalo.tpx.lu/A0bmF3qo" rel="sponsored nofollow noopener" target="_blank">Airalo</a> or <a href="https://saily.tpx.lu/zDFW3eir" rel="sponsored nofollow noopener" target="_blank">Saily</a> or <a href="https://yesim.tpx.lu/NQFbMTrZ" rel="sponsored nofollow noopener" target="_blank">Yesim</a> before you fly, and switch it on when you arrive. Keep your home SIM active for bank security codes sent by text.</p>
 
 <h2 id="local-sim">Living here: a local SIM</h2>
 <p>Panama has two mobile carriers, Tigo and +M&oacute;vil (Cable &amp; Wireless). Both sell cheap prepaid plans and monthly contracts. Coverage is good in cities and towns but patchy in the mountains, on remote beaches and on some islands, so ask neighbours which network works best where you plan to live. Bring your passport when you buy a SIM.</p>
@@ -766,7 +767,7 @@ PAGES = [
 
 <h2 id="direct-flights">Direct flights</h2>
 <p>Copa flies nonstop to Panama City from a long list of US cities, and US airlines add more. From Canada there are direct flights from Toronto and Montr&eacute;al, with seasonal winter service from Calgary. From the UK and Europe you'll usually connect, either through a US hub or on a direct flight from cities such as Madrid or Amsterdam. Because Tocumen is a hub, Panama is also easy to reach from most of Latin America.</p>
-<p>To compare fares across airlines and booking sites in one search, try a flight search engine such as <a href="https://aviasales.tpx.lu/yimjiz1K" rel="sponsored nofollow noopener" target="_blank">Aviasales</a> (affiliate link). Check the final price and baggage rules on the booking page before you pay, and consider booking direct with the airline if the price is close, as changes and refunds are usually simpler.</p>
+<p>To compare fares across airlines and booking sites in one search, try a flight search engine such as <a href="https://aviasales.tpx.lu/yimjiz1K" rel="sponsored nofollow noopener" target="_blank">Aviasales</a>. Check the final price and baggage rules on the booking page before you pay, and consider booking direct with the airline if the price is close, as changes and refunds are usually simpler.</p>
 
 <h2 id="entry">Entry rules</h2>
 <p>Canadian, US and UK citizens don't need a visa for a tourist visit. Bring a passport valid for at least six months beyond your stay and a return or onward ticket, and be ready to show you can support yourself during your visit. The length of stay you're allowed is set by immigration on arrival, so check your entry stamp. If you're bringing a pet, see <a href="/moving/">Moving</a>.</p>
@@ -775,13 +776,13 @@ PAGES = [
 <ul>
   <li><strong>Official airport taxis</strong> charge a fixed fare agreed before you set off, usually around $30 to $40 to the centre.</li>
   <li><strong>Uber</strong> is usually cheaper. Pickups are from a designated area, not the arrivals door, and you'll need data, so set up your <a href="/phones-and-internet/">eSIM</a> before you fly.</li>
-  <li><strong>A pre-booked transfer</strong> costs more than Uber but a driver meets you in arrivals at a fixed price, which helps after a late flight or with lots of luggage. <a href="https://kiwitaxi.tpx.lu/ImrsLPQm" rel="sponsored nofollow noopener" target="_blank">Kiwitaxi</a> and <a href="https://tpx.lu/9BiSXgRl" rel="sponsored nofollow noopener" target="_blank">Welcome Pickups</a> (affiliate links) take bookings from Tocumen to Panama City and beyond.</li>
+  <li><strong>A pre-booked transfer</strong> costs more than Uber but a driver meets you in arrivals at a fixed price, which helps after a late flight or with lots of luggage. <a href="https://kiwitaxi.tpx.lu/ImrsLPQm" rel="sponsored nofollow noopener" target="_blank">Kiwitaxi</a> and <a href="https://tpx.lu/9BiSXgRl" rel="sponsored nofollow noopener" target="_blank">Welcome Pickups</a> take bookings from Tocumen to Panama City and beyond.</li>
   <li><strong>The metro</strong> has an airport branch on Line 2. It's by far the cheapest option but slow, with a transfer, and awkward with big bags.</li>
   <li><strong>Rental cars</strong> can be collected at the airport. See <a href="/renting-a-car/">Renting a car</a>.</li>
 </ul>
 
 <h2 id="delays">If your flight is delayed or cancelled</h2>
-<p>Depending on the airline and route, passenger rules in Canada, the EU and the UK can entitle you to compensation for long delays, cancellations or being bumped from an overbooked flight, sometimes years after the trip. You can claim from the airline yourself for free. A claims service such as <a href="https://airhelp.tpx.lu/cc7eRN6U" rel="sponsored nofollow noopener" target="_blank">AirHelp</a> (affiliate link) checks whether you qualify and handles the claim for a share of any payout.</p>
+<p>Depending on the airline and route, passenger rules in Canada, the EU and the UK can entitle you to compensation for long delays, cancellations or being bumped from an overbooked flight, sometimes years after the trip. You can claim from the airline yourself for free. A claims service such as <a href="https://airhelp.tpx.lu/cc7eRN6U" rel="sponsored nofollow noopener" target="_blank">AirHelp</a> checks whether you qualify and handles the claim for a share of any payout.</p>
 
 <h2 id="getting-around">Reaching the regions</h2>
 <table>
@@ -817,7 +818,7 @@ CHECKLIST = [
 ("12 months before", [
   "Make a scouting trip of at least two weeks, ideally in the rainy season.",
   "Shortlist one or two regions.",
-  "Start Spanish lessons, even an hour a week, for example with an online tutor on <a href=\"https://www.italki.com/affshare?ref=af34599678\" rel=\"sponsored nofollow noopener\" target=\"_blank\">italki</a> (affiliate link).",
+  "Start Spanish lessons, even an hour a week, for example with an online tutor on <a href=\"https://www.italki.com/affshare?ref=af34599678\" rel=\"sponsored nofollow noopener\" target=\"_blank\">italki</a>.",
   "Read up on the residency routes and decide which you might qualify for.",
 ]),
 ("9 months before", [
@@ -842,11 +843,11 @@ CHECKLIST = [
   "Collect originals of every document your lawyer needs.",
   "Get your pets' health certificate endorsed and stamped by a Panamanian consulate.",
   "Notify Panama's Ministry of Health of your pets' arrival at least three days ahead.",
-  "Set up mail forwarding and a plan for paying bills at home. A virtual mailbox such as <a href=\"https://travelingmailbox.com/?ref=3957\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Traveling Mailbox</a> (affiliate link) gives you a US address and scans your letters so you can read them in Panama.",
+  "Set up mail forwarding and a plan for paying bills at home. A virtual mailbox such as <a href=\"https://travelingmailbox.com/?ref=3957\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Traveling Mailbox</a> gives you a US address and scans your letters so you can read them in Panama.",
 ]),
 ("First week in Panama", [
   "Meet your lawyer and start your residency filing.",
-  "Get a local SIM card, or set up a travel eSIM such as <a href=\"https://airalo.tpx.lu/A0bmF3qo\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Airalo</a> (affiliate link) before you fly, so you have data the moment you land.",
+  "Get a local SIM card, or set up a travel eSIM such as <a href=\"https://airalo.tpx.lu/A0bmF3qo\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Airalo</a> before you fly, so you have data the moment you land.",
   "Find your nearest pharmacy, clinic and hospital.",
   "Begin the bank account application.",
 ]),
