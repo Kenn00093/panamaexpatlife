@@ -145,7 +145,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
     </div>
   </div>
   <div class="wrap disclosure">
-    <p>Panama Expat Life is run by a team affiliated with <a href="{PANAMA_PROPERTIES_URL}" rel="noopener">Panama Properties</a>, a licensed Panamanian real estate brokerage. Some links on this site are referral partnerships. Everything here is general information, not legal, tax, immigration or medical advice.</p>
+    <p>Panama Expat Life is run by a team affiliated with <a href="{PANAMA_PROPERTIES_URL}" rel="noopener">Panama Properties</a>, a licensed Panamanian real estate brokerage. Some links on this site are affiliate links. Everything here is general information, not legal, tax, immigration or medical advice.</p>
     <p>&copy; 2026 Panama Expat Life</p>
   </div>
 </footer>
@@ -194,6 +194,7 @@ def section_page(p):
     <h1>{p['h1']}</h1>
     <p class="lead">{p['lead']}</p>
     <p class="meta">By the Panama Expat Life team &middot; Last checked <time datetime="{LAST_CHECKED}">{LAST_CHECKED_HUMAN}</time></p>
+    {'<p class="small">Some links on this page are affiliate links.</p>' if 'rel="sponsored' in p['body'] else ''}
   </div>
   <div class="wrap article-grid">
     <aside class="toc" aria-label="On this page">
@@ -454,6 +455,7 @@ def checklist_page():
     <p class="kicker">Free checklist</p>
     <h1>The Panama move checklist</h1>
     <p class="lead">A month-by-month timeline for moving to Panama, from your scouting trip twelve months out to your first week in the country. Get the printable version and new guides by email, or read the whole checklist right here.</p>
+    <p class="small">Some links on this page are affiliate links.</p>
     {form}
   </div>
   <div class="wrap checklist">
@@ -499,7 +501,7 @@ def about_page():
 
     <h2 id="disclosure">Disclosure</h2>
     <p>Panama Expat Life is run by a team affiliated with <a href="{PANAMA_PROPERTIES_URL}" rel="noopener">Panama Properties</a>, a licensed Panamanian real estate brokerage that represents buyers. Where a guide mentions buying property, we may point readers to Panama Properties.</p>
-    <p>Some links on this site are referral partnerships with businesses such as lawyers, insurance brokers, movers and currency transfer services. If you use them, we may receive a fee, at no extra cost to you. We only list businesses we have vetted, and we label paid listings as such.</p>
+    <p>Some links on this site are referral partnerships with businesses such as lawyers, insurance brokers, movers and currency transfer services. If you use them, we may receive a fee, at no extra cost to you. We only list businesses we have vetted.</p>
     <p>Nothing on this site is legal, tax, immigration, financial or medical advice. Always confirm important decisions with a qualified professional.</p>
   </div>
 </article>
