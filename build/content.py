@@ -354,6 +354,7 @@ PAGES = [
 <h2 id="online-shopping">Shopping online from the US</h2>
 <p>There's no home postal delivery in Panama as North Americans know it. Most expats use a local mailbox and courier company that gives you a Miami address: you order from Amazon or other US shops, the parcels are flown down together and delivered or held for pickup in Panama. Customs duty and 7% sales tax can apply to larger orders, so ask how your mailbox company charges.</p>
 <p>If you'd rather not route everything through Miami, a package forwarder such as <a href="https://www.shipito.com/?id_affiliate=25049" rel="sponsored nofollow noopener" target="_blank">Shipito</a> gives you a free US address at its own warehouse and ships your parcels internationally by courier straight to your address in Panama. It's useful for shops that won't deliver to a mailbox company, or for combining several orders into one box. Compare the shipping cost with a local mailbox service before you choose.</p>
+<p>Letters are a separate problem. Bank statements, tax forms and other mail from home still need an address. A virtual mailbox such as <a href="https://travelingmailbox.com/?ref=3957" rel="sponsored nofollow noopener" target="_blank">Traveling Mailbox</a> gives you a US street address and scans your letters, so you can read them online from Panama.</p>
 """,
 "faq": [
 ("Can I bring my dog to Panama?",
@@ -466,6 +467,7 @@ PAGES = [
 },
 
 # ---------------------------------------------------------------- WHERE TO STAY (draft, no hotel links yet)
+# AFFILIATE: GigSky, Compensair (Travelpayouts), Traveling Mailbox on Moving, ICI on Travel insurance added 28 Nov 2026.
 # AFFILIATE: Preply (Impact, link preply.sjv.io/c/8337838/1987575/24422) added next to italki Nov 2026.
 # AFFILIATE: GetYourGuide (direct, partner_id FSCTQJQ) and Viator (direct, pid P00334768, mcid 42383) tour links added Nov 2026.
 {
@@ -638,7 +640,7 @@ PAGES = [
 <p>Buy before you leave home. Many policies, especially Canadian ones, can't be bought once you've already left, and cancellation cover usually only applies if you buy it soon after booking.</p>
 
 <h2 id="after-you-move">After you move</h2>
-<p>Travel insurance is meant for trips, not for living in Panama. Once you move, you'll need local or international health insurance instead. See <a href="/healthcare/">Healthcare</a> for how those compare. Canadians should also check how long they can be away before losing provincial coverage, which affects when to switch.</p>
+<p>Travel insurance is meant for trips, not for living in Panama. Once you move, you'll need local or international health insurance instead. See <a href="/healthcare/">Healthcare</a> for how those compare. For international plans, a broker such as <a href="https://www.internationalinsurance.com/quote/global-health-plans/?utm_medium=cpl&amp;utm_source=panamaexpatlife&amp;a_bid=dedbdc12" rel="sponsored nofollow noopener" target="_blank">International Citizens Insurance</a> can give you quotes from several insurers. Canadians should also check how long they can be away before losing provincial coverage, which affects when to switch.</p>
 """,
 "faq": [
 ("Do I need travel insurance to visit Panama?",
@@ -726,7 +728,7 @@ PAGES = [
 "lead": "For a scouting trip, a travel eSIM gives you data the moment you land. Once you're living here, a local prepaid or postpaid plan from Panama's two mobile carriers, Tigo and +M&oacute;vil, is cheaper. In cities you can get fibre or cable internet at home; in rural areas, Starlink is an option.",
 "body": """
 <h2 id="esim">Scouting trip: a travel eSIM</h2>
-<p>An eSIM is set up on your phone before you leave, so you have maps, ride-hailing and WhatsApp as soon as you land, without hunting for a SIM shop. Check that your phone is unlocked and supports eSIM, buy a Panama plan from a provider such as <a href="https://airalo.tpx.lu/A0bmF3qo" rel="sponsored nofollow noopener" target="_blank">Airalo</a> or <a href="https://saily.tpx.lu/zDFW3eir" rel="sponsored nofollow noopener" target="_blank">Saily</a> or <a href="https://yesim.tpx.lu/NQFbMTrZ" rel="sponsored nofollow noopener" target="_blank">Yesim</a> before you fly, and switch it on when you arrive. Keep your home SIM active for bank security codes sent by text.</p>
+<p>An eSIM is set up on your phone before you leave, so you have maps, ride-hailing and WhatsApp as soon as you land, without hunting for a SIM shop. Check that your phone is unlocked and supports eSIM, buy a Panama plan from a provider such as <a href="https://airalo.tpx.lu/A0bmF3qo" rel="sponsored nofollow noopener" target="_blank">Airalo</a>, <a href="https://saily.tpx.lu/zDFW3eir" rel="sponsored nofollow noopener" target="_blank">Saily</a>, <a href="https://yesim.tpx.lu/NQFbMTrZ" rel="sponsored nofollow noopener" target="_blank">Yesim</a> or <a href="https://gigsky.tpx.lu/3KatJt8A" rel="sponsored nofollow noopener" target="_blank">GigSky</a> before you fly, and switch it on when you arrive. Keep your home SIM active for bank security codes sent by text.</p>
 
 <h2 id="local-sim">Living here: a local SIM</h2>
 <p>Panama has two mobile carriers, Tigo and +M&oacute;vil (Cable &amp; Wireless). Both sell cheap prepaid plans and monthly contracts. Coverage is good in cities and towns but patchy in the mountains, on remote beaches and on some islands, so ask neighbours which network works best where you plan to live. Bring your passport when you buy a SIM.</p>
@@ -787,7 +789,7 @@ PAGES = [
 </ul>
 
 <h2 id="delays">If your flight is delayed or cancelled</h2>
-<p>Depending on the airline and route, passenger rules in Canada, the EU and the UK can entitle you to compensation for long delays, cancellations or being bumped from an overbooked flight, sometimes years after the trip. You can claim from the airline yourself for free. A claims service such as <a href="https://airhelp.tpx.lu/cc7eRN6U" rel="sponsored nofollow noopener" target="_blank">AirHelp</a> checks whether you qualify and handles the claim for a share of any payout.</p>
+<p>Depending on the airline and route, passenger rules in Canada, the EU and the UK can entitle you to compensation for long delays, cancellations or being bumped from an overbooked flight, sometimes years after the trip. You can claim from the airline yourself for free. A claims service such as <a href="https://airhelp.tpx.lu/cc7eRN6U" rel="sponsored nofollow noopener" target="_blank">AirHelp</a> or <a href="https://compensair.tpx.lu/py7snf29" rel="sponsored nofollow noopener" target="_blank">Compensair</a> checks whether you qualify and handles the claim for a share of any payout.</p>
 
 <h2 id="getting-around">Reaching the regions</h2>
 <table>
