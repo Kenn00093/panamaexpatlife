@@ -84,6 +84,7 @@ PAGES = [
 
 <h2 id="checklist">Get the free move checklist</h2>
 <p>Our <a href="/free-checklist/">free Panama move checklist</a> turns everything on this page into a month-by-month timeline, from twelve months out to your first week in the country.</p>
+<p>Planning your first scouting trip? Check the <a href="https://panamavisitorguide.com/plan/entry-requirements/">entry requirements</a> and <a href="https://panamavisitorguide.com/plan/best-time-to-visit/">the best time to visit</a> on our sister site Panama Visitor Guide.</p>
 """,
 "faq": [
 ("What is the first step in moving to Panama?",
@@ -418,6 +419,7 @@ PAGES = [
   <li><a href="/living-in-bocas-del-toro/">Living in Bocas del Toro</a></li>
 </ul>
 <p>Still deciding on the country? Compare <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a>, <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a>, or read our honest <a href="/pros-and-cons-of-living-in-panama/">pros and cons</a> and <a href="/is-panama-safe/">safety</a> guides.</p>
+<p>Visiting the regions first? Panama Visitor Guide has travel guides to <a href="https://panamavisitorguide.com/destinations/boquete/">Boquete</a>, <a href="https://panamavisitorguide.com/destinations/coronado/">Coronado</a>, <a href="https://panamavisitorguide.com/destinations/pedasi/">Pedas&iacute;</a>, <a href="https://panamavisitorguide.com/destinations/bocas-del-toro/">Bocas del Toro</a> and <a href="https://panamavisitorguide.com/destinations/panama-city/">Panama City</a>.</p>
 """,
 "faq": [
 ("Where do most expats live in Panama?",
@@ -543,6 +545,7 @@ PAGES = [
 
 <h2 id="longer-stays">After the scouting trip</h2>
 <p>Spend one to three weeks in each area on your shortlist before you buy. See <a href="/housing/">Housing</a> for how buying works, and what to check if you rent long-term, and our <a href="/free-checklist/">free move checklist</a> for what to do when.</p>
+<p>Want ideas for your days off between viewings? Panama Visitor Guide covers <a href="https://panamavisitorguide.com/destinations/">Panama's destinations</a> and <a href="https://panamavisitorguide.com/things-to-do/">things to do</a>, with a <a href="https://panamavisitorguide.com/plan/7-day-itinerary/">7-day itinerary</a> you can adapt for a scouting trip.</p>
 """,
 "faq": [
 ("Where should I stay on a scouting trip to Panama?",
@@ -606,6 +609,7 @@ PAGES = [
 
 <h2 id="accidents">If something goes wrong</h2>
 <p>In an accident, don't move the car unless it's dangerous to leave it. Call the police and the rental company's emergency number, wait for the police report (it can take a while), and take your own photos. The insurance claim usually depends on that report.</p>
+<p>For road rules, toll roads and drive times from a visitor's point of view, see <a href="https://panamavisitorguide.com/plan/driving-in-panama/">driving in Panama</a> and <a href="https://panamavisitorguide.com/plan/car-rental/">car rental in Panama</a> on Panama Visitor Guide.</p>
 """,
 "faq": [
 ("Can I drive in Panama with a Canadian or US licence?",
@@ -816,6 +820,7 @@ PAGES = [
     <tr><th scope="row">Bocas del Toro</th><td>Fly from Albrook to Isla Col&oacute;n</td></tr>
   </tbody>
 </table>
+<p>Arriving as a visitor first? Our sister site Panama Visitor Guide has a full <a href="https://panamavisitorguide.com/plan/tocumen-airport/">Tocumen Airport guide</a>, tips on <a href="https://panamavisitorguide.com/plan/flights-to-panama/">flights to Panama</a> and <a href="https://panamavisitorguide.com/plan/getting-around/">getting around Panama</a>.</p>
 """,
 "faq": [
 ("Which airport do I fly into for Panama?",
