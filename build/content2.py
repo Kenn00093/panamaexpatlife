@@ -81,7 +81,7 @@ PAGES2 = [
 <p>Most residents drive. Buses run regularly between Boquete and David, and taxis are easy to find in town. David's airport has domestic flights to Panama City, and the drive to the capital takes most of a day. For a scouting trip, a rental car from David is the easiest option; compare rates on {DISCOVERCARS} or {QEEQ}. For a day out while you are there, see {GYG_BOQUETE}.</p>
 """ + STAY_SECTION + """
 <h2 id="buying">If you decide to buy</h2>
-<p>Many people rent while they learn the area, then buy. If you are ready to look at homes, {PP_BOQUETE} has local agents who live and work in Boquete. Always use your own independent lawyer and buy only titled property.</p>
+<p>Can't decide between mountains and beach? Read <a href="/boquete-vs-coronado/">Boquete vs Coronado</a>. Many people rent while they learn the area, then buy. If you are ready to look at homes, {PP_BOQUETE} has local agents who live and work in Boquete. Always use your own independent lawyer and buy only titled property.</p>
 """,
 "faq": [
 ("Is Boquete a good place to retire in Panama?",
@@ -111,7 +111,7 @@ PAGES2 = [
 </ul>
 
 <h2 id="nearby">Coronado and its neighbours</h2>
-<p>"Coronado" often means a whole stretch of coast. Gorgona and Nueva Gorgona are closer to the city; San Carlos, El Palmar and Playa Blanca are further west; Santa Clara and Farallón are quieter again. Each has its own feel, from high-rise beachfront towers to small houses on unpaved streets.</p>
+<p>"Coronado" often means a whole stretch of coast. Gorgona and Nueva Gorgona are closer to the city; San Carlos, El Palmar and Playa Blanca are further west; Santa Clara and Farallón are quieter again. Inland, the cooler mountain town of El Valle de Antón is under an hour away. Each has its own feel, from high-rise beachfront towers to small houses on unpaved streets.</p>
 
 <h2 id="trade-offs">What takes adjusting to</h2>
 <ul>
@@ -171,10 +171,11 @@ PAGES2 = [
   <li><strong>Walkability varies a lot.</strong> Pavements can be patchy; El Cangrejo, San Francisco and the Cinta Costera are among the easier areas on foot.</li>
   <li><strong>Building quality matters.</strong> In tower living, the building's management, maintenance fees, water pressure and backup power matter as much as the apartment itself.</li>
   <li><strong>Flooding.</strong> Some low-lying streets flood in heavy rain. Ask neighbours and visit in the rainy season.</li>
+  <li><strong>Schools.</strong> Families often choose a neighbourhood by the school run; see <a href="/international-schools/">international schools in Panama</a>.</li>
 </ul>
 
 <h2 id="settling">Settling in</h2>
-<p>Uber and taxis are easy to use, and the Metro covers several central areas. Get a local SIM or eSIM from {AIRALO} or {SAILY} before you land so maps and ride apps work straight away; see our <a href="/phones-and-internet/">phones and internet</a> guide. To get to know the city on a scouting trip, browse {GYG_CITY}.</p>
+<p>Want island quiet with the city close by? See our guide to living on Taboga and Contadora. Uber and taxis are easy to use, and the Metro covers several central areas. Get a local SIM or eSIM from {AIRALO} or {SAILY} before you land so maps and ride apps work straight away; see our <a href="/phones-and-internet/">phones and internet</a> guide. To get to know the city on a scouting trip, browse {GYG_CITY}.</p>
 """ + STAY_SECTION + """
 <h2 id="buying">If you decide to buy</h2>
 <p>For condos and homes in the city, see {PP_CITY}. Check the building's fees, reserve fund and management before you sign anything.</p>

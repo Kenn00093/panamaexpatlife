@@ -187,7 +187,7 @@ tbody th { font-weight: 700; }
 
 /* Footer */
 .site-footer { margin-top: 0; background: var(--paper-2); border-top: 1px solid var(--line); padding-top: 40px; font-size: 0.95rem; }
-.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
 @media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr; } }
 .footer-brand { font-family: var(--serif); font-weight: 650; font-size: 1.2rem; margin: 0 0 6px; }
 .footer-head { font-weight: 700; margin: 0 0 8px; }
@@ -205,3 +205,14 @@ tbody th { font-weight: 700; }
 .guide-box-title { font-family: var(--serif); font-weight: 650; font-size: 1.35rem; line-height: 1.25; }
 .guide-soon { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 999px; background: var(--paper-2); color: var(--ink); letter-spacing: 0.04em; font-size: 0.72rem; }
 .check-group h3 { font-size: 1.2rem; margin: 18px 0 8px; }
+
+/* Topic hubs, section links and grouped home cards (Nov 2026) */
+.cards-group { font-size: 1.3rem; margin: 2rem 0 0.75rem; }
+.cards-group a { color: var(--ink); text-decoration: none; }
+.cards-group a:hover { color: var(--accent); }
+.more-link { margin: 0.75rem 0 0; font-weight: 600; }
+.more-in-section { margin-top: 2.5rem; }
+.more-in-section h2 { font-size: 1.35rem; }
+.link-list { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 0.4rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.link-list a { text-decoration: none; }
+.link-list a:hover { text-decoration: underline; }

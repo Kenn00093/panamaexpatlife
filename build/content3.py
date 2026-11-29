@@ -140,7 +140,7 @@ PAGES3 = [
 
 <h2 id="who">Who tends to be happiest</h2>
 <p>People who visit first, keep a sense of humour about paperwork, learn some Spanish and choose their town for how they will actually live, not how it felt on holiday. Spending one to three weeks in each area on your shortlist is the single best way to find out.</p>
-<p>Comparing countries? See <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a> and <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a>.</p>
+<p>Comparing countries? See <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a>, <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a> and <a href="/panama-vs-belize/">Panama vs Belize</a>. Ready to plan? Follow our <a href="/start-here/">step-by-step roadmap</a>.</p>
 """,
 "faq": [
 ("What are the downsides of living in Panama?",
@@ -182,7 +182,7 @@ PAGES3 = [
 
 <h2 id="hazards">Natural hazards</h2>
 <ul>
-  <li><strong>Earthquakes.</strong> Panama has earthquakes, especially in the west and south; the 9 October 2026 quake damaged parts of Veraguas. Check how a building is constructed before you buy or rent.</li>
+  <li><strong>Earthquakes.</strong> Panama has earthquakes, especially in the west and south; the 9 October 2026 quake damaged parts of Veraguas province, which also takes in the coast around Santa Catalina. Check how a building is constructed before you buy or rent.</li>
   <li><strong>Flooding and landslides</strong> in the rainy season, in some low-lying city streets and on mountain roads.</li>
   <li><strong>Hurricanes</strong> are rare, because Panama lies south of the usual track, though distant storms bring heavy rain.</li>
 </ul>
@@ -581,6 +581,7 @@ PAGES3 = [
 
 <h2 id="home-admin">Home admin</h2>
 <p>Pension and tax mail keeps arriving at your old address. {MAILBOX} scans it so you can deal with it from Panama.</p>
+<p>Planning for later years? See <a href="/ageing-in-panama/">ageing in Panama</a> and the full list of <a href="/pensionado-discounts/">Pensionado discounts</a>.</p>
 """,
 "faq": [
 ("Can I retire in Panama on Social Security alone?",
@@ -674,7 +675,7 @@ PAGES3 = [
 
 <h2 id="dont">What not to rush</h2>
 <p>Don't buy property or sign a long lease in your first month. Spend one to three weeks living in each area on your shortlist first, and you will make a far better choice.</p>
-<p>Want the whole timeline, from twelve months before the move? Get the <a href="/free-checklist/">free month-by-month checklist</a>.</p>
+<p>Want the whole timeline, from twelve months before the move? Get the <a href="/free-checklist/">free month-by-month checklist</a> and follow our <a href="/start-here/">step-by-step roadmap</a>.</p>
 """,
 "faq": [
 ("What should I do first when I move to Panama?",
