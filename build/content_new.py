@@ -5,6 +5,7 @@ import re
 import content2 as c2
 from content2 import PAGES2, pp, wise
 from content3 import PAGES3
+from content4 import PAGES4
 
 TOKENS = {
     "DISCOVERCARS": c2.DISCOVERCARS, "ECONOMYBOOKINGS": c2.ECONOMYBOOKINGS, "QEEQ": c2.QEEQ,
@@ -15,6 +16,7 @@ TOKENS = {
     "GYG_BOQUETE": c2.GYG_BOQUETE, "GYG_BOCAS": c2.GYG_BOCAS, "GYG_CITY": c2.GYG_CITY,
     "WISE_COMPARE": wise("compare-countries"), "WISE_PENSION": wise("retiring-on-a-pension"),
     "WISE_NOMAD": wise("remote-work-visa"), "WISE_FIRST30": wise("first-30-days"),
+    "WISE_CANADA": wise("leaving-canada"), "WISE_BANKS": wise("banks-in-panama"),
     "PP_BOQUETE": pp("/boquete-real-estate-invest-retire-buy", "Panama Properties"),
     "PP_CORONADO": pp("/coronado-chame-sancarlos-real-estate-for-sale", "Panama Properties"),
     "PP_CITY": pp("/panama-city-real-estate-for-sale-investment-condos", "Panama Properties' Panama City listings"),
@@ -47,12 +49,14 @@ PER_PAGE = {
     "panama-vs-mexico-vs-ecuador": {"https://aviasales.tpx.lu/yimjiz1K": "https://aviasales.tpx.lu/voyB12ZF"},
     "remote-work-visa": {"https://airalo.tpx.lu/A0bmF3qo": "https://airalo.tpx.lu/Cn8RVbI6", "https://saily.tpx.lu/zDFW3eir": "https://saily.tpx.lu/CUKDb6sj"},
     "shipping-a-car-to-panama": {"https://economybookings.tpx.lu/PffIAzlP": "https://economybookings.tpx.lu/NtBsuqfV", "https://qeeq.tpx.lu/uiJkN7pL": "https://qeeq.tpx.lu/veDu8Ikv"},
+    "panama-vs-belize": {"https://aviasales.tpx.lu/yimjiz1K": "https://aviasales.tpx.lu/NzBH7F0r"},
     "vpn-and-streaming": {"https://airalo.tpx.lu/A0bmF3qo": "https://airalo.tpx.lu/P9Vb8kNW", "https://saily.tpx.lu/zDFW3eir": "https://saily.tpx.lu/caRluz2M"},
 }
 
 NEW_PAGES = []
-for p in PAGES2 + PAGES3:
+for p in PAGES2 + PAGES3 + PAGES4:
     p = dict(p)
+    p.setdefault("checked", "2026-11-29")
     p["body"] = fill(p["body"])
     for old, new in PER_PAGE.get(p["slug"], {}).items():
         assert old in p["body"], (p["slug"], old)
@@ -79,5 +83,25 @@ NEW_HOOKS = {
     "vpn-and-streaming": "The guide covers phones, internet and utilities region by region, plus keeping your affairs at home in order.",
     "retiring-on-a-pension": "The guide has monthly budgets for city, beach and highland living, plus taxes, pensions and leaving home cleanly.",
     "remote-work-visa": "Thinking of staying longer? The guide covers residency routes, working and doing business in Panama, and taxes.",
+    "living-in-el-valle": "The guide compares every expat region, with budgets, healthcare and the local contacts we trust.",
+    "living-in-chitre-and-las-tablas": "The guide covers the Azuero Peninsula in depth, with the hospitals, lawyers and contacts we use there.",
+    "living-in-santa-catalina": "The guide covers remote living: healthcare and evacuation planning, internet, and the contacts to call.",
+    "living-on-taboga-and-contadora": "The guide covers island and coastal living, with budgets and the practical contacts you'll need.",
+    "boquete-vs-coronado": "The guide has monthly budgets for mountain and beach living, plus the hospitals and contacts in both areas.",
+    "panama-vs-belize": "Leaning towards Panama? The guide is the complete plan, from residency to your first year, with a contact for every step.",
+    "pensionado-discounts": "The guide walks through the Pensionado visa step by step, names the lawyers we use and shows how retirees budget.",
+    "us-taxes-for-americans-in-panama": "The guide covers leaving the US cleanly: taxes, pensions, health cover and banking, in one plan.",
+    "leaving-canada-for-panama": "The guide covers leaving Canada cleanly: non-residency, pensions, health cover and banks, with a 12-month timeline.",
+    "medicare-and-panama": "The guide names the health insurance broker we use and lists private hospitals and clinics in every region.",
+    "banks-in-panama-for-expats": "The guide covers banking and moving money step by step, with the contacts who can introduce you to a bank.",
+    "cedula-and-residency-card": "The guide names the immigration lawyers we use by region and covers keeping your residency once you have it.",
+    "electricity-and-utilities": "The guide covers utilities region by region, with monthly budgets for city, beach and highland homes.",
+    "hiring-household-help": "The guide covers hiring household help, tradespeople and property managers, with contacts we trust.",
+    "international-schools": "The guide's family chapter covers schools, kids and settling in, region by region.",
+    "making-friends-expat-community": "The guide's settling-in chapters cover community, culture and adjusting to life in Panama.",
+    "rainy-season-by-region": "The guide has a yearly calendar, natural-hazard planning and what to check in a home before you rent or buy.",
+    "hospitals-in-panama-city": "The guide lists private hospitals and clinics in every region and names the insurance broker we use.",
+    "renting-long-term": "The guide covers renting and scouting before you buy, with the contacts and checks we use.",
+    "ageing-in-panama": "The guide's 'Ageing in Panama' chapter covers care, wills, insurance and planning ahead, with contacts.",
     "first-30-days": "The guide's 'Your first 30 days' chapter turns this into a day-by-day plan, with the contacts to call.",
 }

@@ -13,6 +13,9 @@ from config import (GUIDE_BUY_URL, GUIDE_NAME, GUIDE_PATH, GUIDE_PRICE, KIT_FORM
                     LAST_CHECKED, LAST_CHECKED_HUMAN, NAV, PANAMA_PROPERTIES_URL, SITE_NAME,
                     SITE_TAGLINE, SITE_URL)
 from content import CHECKLIST, PAGES
+from seo import META, SECTIONS, SECTION_OF, SECTION_TITLE, hub_path, link_page, seo_title
+for _p in PAGES:
+    _p.update(META.get(_p["slug"], {}))
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
@@ -28,6 +31,19 @@ def text(s):
     """Plain text (entities decoded, tags stripped) for JSON-LD and llms.txt."""
     import re
     return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December"]
+
+
+def human_date(iso):
+    y, m, _ = iso.split("-")
+    return f"{MONTHS[int(m) - 1]} {y}"
+
+
+def page_date(p):
+    return p.get("checked", LAST_CHECKED)
 
 
 def ld(obj):
@@ -77,14 +93,14 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{verify}<title>{title}</title>
+{verify}<title>{seo_title(title)}</title>
 <meta name="description" content="{description}">
 {robots}
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:type" content="{og_type}">
-<meta property="og:title" content="{title}">
+<meta property="og:title" content="{seo_title(title)}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="en_CA">
@@ -135,6 +151,12 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
       </ul>
     </div>
     <div>
+      <p class="footer-head">Topics</p>
+      <ul class="footer-links">
+        {"".join(f'<li><a href="{hub_path(k)}">{t}</a></li>' for k, t, _, _ in SECTIONS)}
+      </ul>
+    </div>
+    <div>
       <p class="footer-head">About</p>
       <ul class="footer-links">
         <li><a href="/about/">About us</a></li>
@@ -154,14 +176,56 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 """
 
 
-def breadcrumb(items):
-    return {
+def breadcrumb(items, path=None):
+    out = {
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE_URL + p}
             for i, (n, p) in enumerate(items)
         ],
     }
+    if path:
+        out["@id"] = SITE_URL + path + "#breadcrumb"
+    return out
+
+
+def hub_page(key, title, intro, slugs):
+    path = hub_path(key)
+    cards = "".join(
+        f'<li><a class="card-link" href="/{s}/"><span class="card-kicker">{PAGE_BY_SLUG[s]["kicker"]}</span>'
+        f'<span class="card-title">{PAGE_BY_SLUG[s]["h1"]}</span><span class="card-text">{PAGE_BY_SLUG[s]["description"]}</span></a></li>'
+        for s in slugs)
+    others = "".join(f'<li><a href="{hub_path(k)}">{t}</a></li>' for k, t, _, _ in SECTIONS if k != key)
+    body = f"""
+<article class="article">
+  <div class="wrap article-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">{title}</li></ol></nav>
+    <p class="kicker">Guides</p>
+    <h1>{title}</h1>
+    <p class="lead">{intro}</p>
+  </div>
+  <section class="wrap guides" aria-label="{title} guides">
+    <ul class="cards">{cards}</ul>
+  </section>
+  <section class="wrap more-in-section" aria-labelledby="topics-title">
+    <h2 id="topics-title">Other topics</h2>
+    <ul class="link-list">{others}</ul>
+  </section>
+  {cta_band()}
+</article>
+"""
+    schema = [
+        {"@type": "CollectionPage", "@id": SITE_URL + path + "#webpage", "url": SITE_URL + path,
+         "name": f"{title}: Panama expat guides", "description": intro, "inLanguage": LANG,
+         "isPartOf": {"@id": SITE_URL + "/#website"},
+         "breadcrumb": {"@id": SITE_URL + path + "#breadcrumb"},
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "url": f"{SITE_URL}/{s}/",
+              "name": text(PAGE_BY_SLUG[s]["h1"])} for i, s in enumerate(slugs)]}},
+        breadcrumb([("Home", "/"), (title, path)], path),
+    ]
+    return layout(path=path, title=f"{title}: Guides for Moving to Panama | {SITE_NAME}",
+                  description=intro, body=body, schema=schema)
 
 
 def faq_schema(faq, path):
@@ -178,6 +242,13 @@ def faq_schema(faq, path):
 
 def section_page(p):
     path = f"/{p['slug']}/"
+    p = dict(p)
+    p["body"], _ = link_page(path, p["body"])
+    key = SECTION_OF[p["slug"]]
+    hub = hub_path(key)
+    checked = page_date(p)
+    siblings = [s for s in next(sl for k, _, _, sl in SECTIONS if k == key) if s != p["slug"]]
+    more_html = "".join(f'<li><a href="/{s}/">{PAGE_BY_SLUG[s]["h1"]}</a></li>' for s in siblings)
     toc = [(h, t) for h, t in __import__("re").findall(r'<h2 id="([^"]+)">(.*?)</h2>', p["body"])]
     toc_html = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
     faq_html = "".join(
@@ -189,11 +260,11 @@ def section_page(p):
     body = f"""
 <article class="article">
   <div class="wrap article-head">
-    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">{p['kicker']}</li></ol></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="{hub}">{SECTION_TITLE[key]}</a></li><li aria-current="page">{p['kicker']}</li></ol></nav>
     <p class="kicker">{p['kicker']}</p>
     <h1>{p['h1']}</h1>
     <p class="lead">{p['lead']}</p>
-    <p class="meta">By the Panama Expat Life team &middot; Last checked <time datetime="{LAST_CHECKED}">{LAST_CHECKED_HUMAN}</time></p>
+    <p class="meta">By the Panama Expat Life team &middot; Last checked <time datetime="{checked}">{human_date(checked)}</time></p>
     {'<p class="small">Some links on this page are affiliate links.</p>' if 'rel="sponsored' in p['body'] else ''}
   </div>
   <div class="wrap article-grid">
@@ -210,6 +281,11 @@ def section_page(p):
     </div>
   </div>
   {guide_box(p['slug'])}
+  <section class="wrap more-in-section" aria-labelledby="more-title">
+    <h2 id="more-title">More in {SECTION_TITLE[key]}</h2>
+    <ul class="link-list">{more_html}</ul>
+    <p><a href="{hub}">All {SECTION_TITLE[key].lower()} guides &rarr;</a></p>
+  </section>
   <section class="wrap related" aria-labelledby="related-title">
     <h2 id="related-title">Keep reading</h2>
     <ul class="cards cards-3">{related}</ul>
@@ -224,14 +300,20 @@ def section_page(p):
             "headline": text(p["h1"]),
             "description": text(p["description"]),
             "inLanguage": LANG,
-            "dateModified": LAST_CHECKED,
-            "datePublished": LAST_CHECKED,
-            "mainEntityOfPage": SITE_URL + path,
+            "dateModified": checked,
+            "datePublished": p.get("published", checked),
+            "mainEntityOfPage": {"@id": SITE_URL + path + "#webpage"},
+            "isPartOf": {"@id": SITE_URL + "/#website"},
+            "articleSection": SECTION_TITLE[key],
+            "image": SITE_URL + "/og-image.png",
             "author": {"@id": SITE_URL + "/#organization"},
             "publisher": {"@id": SITE_URL + "/#organization"},
             "about": {"@type": "Country", "name": "Panama"},
         },
-        breadcrumb([("Home", "/"), (p["kicker"], path)]),
+        {"@type": "WebPage", "@id": SITE_URL + path + "#webpage", "url": SITE_URL + path,
+         "name": text(p["h1"]), "isPartOf": {"@id": SITE_URL + "/#website"},
+         "breadcrumb": {"@id": SITE_URL + path + "#breadcrumb"}, "inLanguage": LANG},
+        breadcrumb([("Home", "/"), (SECTION_TITLE[key], hub), (p["kicker"], path)], path),
         faq_schema(p["faq"], path),
     ]
     return layout(path=path, title=p["title"], description=p["description"], body=body,
@@ -354,16 +436,21 @@ def guide_page():
                "name": GUIDE_NAME, "isPartOf": {"@id": SITE_URL + "/#website"},
                "about": {"@type": "Country", "name": "Panama"}},
               breadcrumb([("Home", "/"), ("The relocation guide", GUIDE_PATH)])]
-    return layout(path=GUIDE_PATH, title=f"{GUIDE_NAME}: The Complete Guide to Moving to Panama | {SITE_NAME}",
+    return layout(path=GUIDE_PATH, title=f"{GUIDE_NAME}: Moving to Panama, Step by Step",
                   description="A complete, downloadable guide to moving to Panama: step-by-step plan, real costs, and the vetted lawyers, doctors, movers and local contacts we use in every region.",
                   body=body, schema=schema)
 
 
 def home_page():
+    def card(s):
+        p = PAGE_BY_SLUG[s]
+        return (f'<li><a class="card-link" href="/{s}/"><span class="card-kicker">{p["kicker"]}</span>'
+                f'<span class="card-title">{p["h1"]}</span><span class="card-text">{p["description"]}</span></a></li>')
     cards = "".join(
-        f'<li><a class="card-link" href="/{p["slug"]}/"><span class="card-kicker">{p["kicker"]}</span>'
-        f'<span class="card-title">{p["h1"]}</span><span class="card-text">{p["description"]}</span></a></li>'
-        for p in PAGES)
+        f'<h3 class="cards-group"><a href="{hub_path(k)}">{t}</a></h3><ul class="cards">'
+        + "".join(card(s) for s in slugs[:6]) + "</ul>"
+        + (f'<p class="more-link"><a href="{hub_path(k)}">All {len(slugs)} {t.lower()} guides &rarr;</a></p>' if len(slugs) > 6 else "")
+        for k, t, _, slugs in SECTIONS)
     def photo(pid, alt, label, credit, credit_url, first=False):
         base = f"https://images.unsplash.com/{pid}?fm=jpg&q=70&fit=crop&crop=entropy&auto=format"
         srcset = ", ".join(f"{base}&w={w}&h={round(w*0.62)} {w}w" for w in (640, 960, 1280))
@@ -403,7 +490,7 @@ def home_page():
 
 <section class="wrap guides" aria-labelledby="guides-title">
   <h2 id="guides-title">The guides</h2>
-  <ul class="cards">{cards}</ul>
+  {cards}
 </section>
 
 <section class="wrap regions-teaser" aria-labelledby="regions-title">
@@ -553,7 +640,9 @@ def not_found_page():
 
 
 def sitemap(paths):
-    urls = "".join(f"<url><loc>{SITE_URL}{p}</loc><lastmod>{LAST_CHECKED}</lastmod></url>" for p in paths)
+    dates = {f"/{p['slug']}/": page_date(p) for p in PAGES}
+    newest = max(dates.values())
+    urls = "".join(f"<url><loc>{SITE_URL}{p}</loc><lastmod>{dates.get(p, newest)}</lastmod></url>" for p in paths)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n'
 
 
@@ -652,6 +741,11 @@ def main():
     for p in PAGES:
         write(f"{p['slug']}/index.html", section_page(p))
         paths.append(f"/{p['slug']}/")
+    missing = [p["slug"] for p in PAGES if p["slug"] not in SECTION_OF]
+    assert not missing, f"pages without a section: {missing}"
+    for key, title, intro, slugs in SECTIONS:
+        write(f"guides/{key}/index.html", hub_page(key, title, intro, slugs))
+        paths.append(hub_path(key))
     write("relocation-guide/index.html", guide_page()); paths.append(GUIDE_PATH)
     write("free-checklist/index.html", checklist_page()); paths.append("/free-checklist/")
     write("about/index.html", about_page()); paths.append("/about/")

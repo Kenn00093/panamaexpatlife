@@ -150,6 +150,7 @@ PAGES = [
 <ul>
   <li>Most routes need a police record check, apostilled documents and Spanish translations. See <a href="/residency-documents/">documents to bring for residency</a>.</li>
   <li>Working remotely for a company abroad? See <a href="/remote-work-visa/">Panama's remote-worker visa</a>.</li>
+  <li>Once approved, you'll get a residency card and, as a permanent resident, a cédula. See <a href="/cedula-and-residency-card/">getting your cédula</a>, and the full list of <a href="/pensionado-discounts/">Pensionado discounts</a>.</li>
   <li>Applications are filed through a Panamanian attorney, not by you directly.</li>
   <li>Citizens of Canada, the US and many European countries can usually visit as tourists for up to 180 days while preparing, but check your own nationality's current entry rules.</li>
 </ul>
@@ -206,6 +207,7 @@ PAGES = [
   <li>Choose a home with good cross-ventilation, shade and ceiling fans.</li>
   <li>Use Pensionado discounts if you qualify.</li>
   <li>Spend a week or more living in a town before you buy, so you learn its real costs before committing.</li>
+  <li>Budget for help at home if you want it; see <a href="/hiring-household-help/">hiring household help</a>.</li>
 </ul>
 
 <p>We're building town-by-town monthly budgets from real expat households. Join our <a href="/free-checklist/">free checklist list</a> to get them when they're published.</p>
@@ -300,7 +302,7 @@ PAGES = [
 
 <h2 id="tax">Tax basics</h2>
 <p>Panama uses a territorial tax system: in general, it taxes income earned in Panama, not income from abroad. That doesn't remove obligations at home. US citizens, for example, are taxed on worldwide income wherever they live, and other countries have their own residency rules. Speak to a tax adviser who understands both countries before you move.</p>
-<p>Retiring on US Social Security, CPP or OAS? See <a href="/retiring-on-a-pension/">retiring in Panama on a pension</a>.</p>
+<p>Retiring on US Social Security, CPP or OAS? See <a href="/retiring-on-a-pension/">retiring in Panama on a pension</a>. Americans should also read <a href="/us-taxes-for-americans-in-panama/">US taxes for Americans in Panama</a>, and Canadians <a href="/leaving-canada-for-panama/">leaving Canada for Panama</a>. To open an account here, see <a href="/banks-in-panama-for-expats/">banks in Panama for expats</a>.</p>
 """,
 "faq": [
 ("What currency does Panama use?",
@@ -406,6 +408,7 @@ PAGES = [
   <li><strong>Climate first.</strong> If you dislike heat, start with Boquete, Volc&aacute;n or El Valle.</li>
   <li><strong>Healthcare distance.</strong> Map the drive to the nearest hospital you'd actually use.</li>
   <li><strong>Community.</strong> Boquete, Coronado and Panama City have large expat communities; much of Azuero and Veraguas does not, and Spanish matters more there.</li>
+  <li><strong>Family.</strong> If you have children, school options narrow quickly outside Panama City; see <a href="/international-schools/">international schools</a>.</li>
   <li><strong>Season.</strong> Visit in the rainy season (roughly May to November in most of the country) as well as the dry season.</li>
 </ul>
 
@@ -417,8 +420,14 @@ PAGES = [
   <li><a href="/living-in-david-and-volcan/">Living in David and Volc&aacute;n</a></li>
   <li><a href="/living-in-pedasi/">Living in Pedas&iacute; and the Azuero Peninsula</a></li>
   <li><a href="/living-in-bocas-del-toro/">Living in Bocas del Toro</a></li>
+  <li><a href="/living-in-el-valle/">Living in El Valle de Ant&oacute;n</a></li>
+  <li><a href="/living-in-chitre-and-las-tablas/">Living in Chitr&eacute; and Las Tablas</a></li>
+  <li><a href="/living-in-santa-catalina/">Living in Santa Catalina and the Veraguas coast</a></li>
+  <li><a href="/living-on-taboga-and-contadora/">Island living on Taboga and Contadora</a></li>
+  <li><a href="/boquete-vs-coronado/">Boquete vs Coronado: mountains or beach?</a></li>
+  <li><a href="/rainy-season-by-region/">Panama's rainy season, region by region</a></li>
 </ul>
-<p>Still deciding on the country? Compare <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a>, <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a>, or read our honest <a href="/pros-and-cons-of-living-in-panama/">pros and cons</a> and <a href="/is-panama-safe/">safety</a> guides.</p>
+<p>Still deciding on the country? Compare <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a>, <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a>, <a href="/panama-vs-belize/">Panama vs Belize</a>, or read our honest <a href="/pros-and-cons-of-living-in-panama/">pros and cons</a> and <a href="/is-panama-safe/">safety</a> guides.</p>
 <p>Visiting the regions first? Panama Visitor Guide has travel guides to <a href="https://panamavisitorguide.com/destinations/boquete/">Boquete</a>, <a href="https://panamavisitorguide.com/destinations/coronado/">Coronado</a>, <a href="https://panamavisitorguide.com/destinations/pedasi/">Pedas&iacute;</a>, <a href="https://panamavisitorguide.com/destinations/bocas-del-toro/">Bocas del Toro</a> and <a href="https://panamavisitorguide.com/destinations/panama-city/">Panama City</a>.</p>
 """,
 "faq": [
@@ -722,6 +731,7 @@ PAGES = [
   <li><strong>Consider a multi-currency account</strong> if you still have income or bills in your home currency. A service such as <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-moving-money-everyday" rel="sponsored nofollow noopener" target="_blank">Wise</a> lets you hold both currencies, convert when the rate suits you and spend in dollars with its card.</li>
   <li><strong>Carry small bills.</strong> Many small shops can't change a $50 or $100 note, and cash is still common outside Panama City.</li>
 </ul>
+<p>Next steps: open a local account (see <a href="/banks-in-panama-for-expats/">banks in Panama for expats</a>), set up your pension deposits (see <a href="/retiring-on-a-pension/">retiring on a pension</a>) and check your tax position at home (<a href="/us-taxes-for-americans-in-panama/">US taxes</a> or <a href="/leaving-canada-for-panama/">leaving Canada</a>).</p>
 """,
 "faq": [
 ("What is the cheapest way to send money to Panama?",
@@ -760,6 +770,7 @@ PAGES = [
   <li><strong>Streaming and banking from home:</strong> see <a href="/vpn-and-streaming/">VPNs, streaming and online banking</a>.</li>
   <li><strong>Test before you sign a lease.</strong> If you work online, run a speed test at the property at a busy time of day, and ask what happens during power cuts.</li>
 </ul>
+<p>Working remotely from Panama? See the <a href="/remote-work-visa/">remote-worker visa</a>. For bills and suppliers, see <a href="/electricity-and-utilities/">electricity and utilities</a>, and before you sign anything, our <a href="/renting-long-term/">long-term renting guide</a>.</p>
 """,
 "faq": [
 ("Which mobile carrier is best in Panama?",
