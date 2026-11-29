@@ -5,6 +5,7 @@ answer engines download. Run:  python3 build/build.py
 """
 
 import html
+import tracking
 import json
 import shutil
 from pathlib import Path
@@ -721,6 +722,8 @@ HEADERS = """/*
 
 
 def write(rel, content):
+    if str(rel).endswith(".html"):
+        content = tracking.tag_html(content, "pel", str(rel))
     f = OUT / rel
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(content, encoding="utf-8")
@@ -756,6 +759,7 @@ def main():
     write("llms.txt", llms_txt())
     write("_headers", HEADERS)
     print(f"Built {len(paths)} pages into {OUT}")
+    tracking.finish()
 
 
 if __name__ == "__main__":
