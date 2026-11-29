@@ -31,10 +31,32 @@ def fill(s):
     return out
 
 
+# Per-page Travelpayouts links (sub IDs pel-<page>-<brand>, created 29 Nov 2026).
+PER_PAGE = {
+    "first-30-days": {"https://airalo.tpx.lu/A0bmF3qo": "https://airalo.tpx.lu/B19CAPQM", "https://saily.tpx.lu/zDFW3eir": "https://saily.tpx.lu/3rijbq4F",
+                      "https://kiwitaxi.tpx.lu/ImrsLPQm": "https://kiwitaxi.tpx.lu/cXK2RKio", "https://tpx.lu/9BiSXgRl": "https://tpx.lu/GFifgDQ7"},
+    "living-in-bocas-del-toro": {"https://aviasales.tpx.lu/yimjiz1K": "https://aviasales.tpx.lu/umLP4A9X"},
+    "living-in-boquete": {"https://qeeq.tpx.lu/uiJkN7pL": "https://qeeq.tpx.lu/Nleneuct"},
+    "living-in-coronado": {"https://economybookings.tpx.lu/PffIAzlP": "https://economybookings.tpx.lu/6IWs11iO", "https://kiwitaxi.tpx.lu/ImrsLPQm": "https://kiwitaxi.tpx.lu/cx9dPfXn",
+                           "https://tpx.lu/9BiSXgRl": "https://tpx.lu/soFHReZh"},
+    "living-in-david-and-volcan": {"https://economybookings.tpx.lu/PffIAzlP": "https://economybookings.tpx.lu/pCXwRA1C"},
+    "living-in-pedasi": {"https://qeeq.tpx.lu/uiJkN7pL": "https://qeeq.tpx.lu/yeZP8LG2"},
+    "panama-city-neighbourhoods": {"https://airalo.tpx.lu/A0bmF3qo": "https://airalo.tpx.lu/8k2lE2ji", "https://saily.tpx.lu/zDFW3eir": "https://saily.tpx.lu/eaQ1GNqQ"},
+    "panama-drivers-licence": {"https://economybookings.tpx.lu/PffIAzlP": "https://economybookings.tpx.lu/TP1nTUtP", "https://qeeq.tpx.lu/uiJkN7pL": "https://qeeq.tpx.lu/WOGkBCh6"},
+    "panama-vs-costa-rica": {"https://aviasales.tpx.lu/yimjiz1K": "https://aviasales.tpx.lu/CftgBwu4"},
+    "panama-vs-mexico-vs-ecuador": {"https://aviasales.tpx.lu/yimjiz1K": "https://aviasales.tpx.lu/voyB12ZF"},
+    "remote-work-visa": {"https://airalo.tpx.lu/A0bmF3qo": "https://airalo.tpx.lu/Cn8RVbI6", "https://saily.tpx.lu/zDFW3eir": "https://saily.tpx.lu/CUKDb6sj"},
+    "shipping-a-car-to-panama": {"https://economybookings.tpx.lu/PffIAzlP": "https://economybookings.tpx.lu/NtBsuqfV", "https://qeeq.tpx.lu/uiJkN7pL": "https://qeeq.tpx.lu/veDu8Ikv"},
+    "vpn-and-streaming": {"https://airalo.tpx.lu/A0bmF3qo": "https://airalo.tpx.lu/P9Vb8kNW", "https://saily.tpx.lu/zDFW3eir": "https://saily.tpx.lu/caRluz2M"},
+}
+
 NEW_PAGES = []
 for p in PAGES2 + PAGES3:
     p = dict(p)
     p["body"] = fill(p["body"])
+    for old, new in PER_PAGE.get(p["slug"], {}).items():
+        assert old in p["body"], (p["slug"], old)
+        p["body"] = p["body"].replace(old, new)
     NEW_PAGES.append(p)
 
 NEW_HOOKS = {
