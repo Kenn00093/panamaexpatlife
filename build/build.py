@@ -267,6 +267,8 @@ GUIDE_HOOKS = {
     "phones-and-internet": "The guide lists the internet provider, generator company, mailbox service and tradespeople we use, with contact details.",
     "flying-to-panama": "The guide covers domestic flights and charters, long-distance buses, Uber and driving, with contacts and fares.",
 }
+from content_new import NEW_HOOKS  # noqa: E402
+GUIDE_HOOKS.update(NEW_HOOKS)
 
 
 def guide_cta(label="See what's inside"):

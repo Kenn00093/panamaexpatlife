@@ -71,6 +71,7 @@ PAGES = [
   <li><strong>Talk to people who live there.</strong> Long-term renters, local business owners and expat groups will tell you what brochures leave out, from water and power cuts to the best time of year.</li>
   <li><strong>Don't sign anything yet.</strong> Use the trip to shortlist towns, meet a lawyer or two and line up a rental for your move. Buying can wait.</li>
 </ul>
+<p>Once you have moved, our <a href="/first-30-days/">first 30 days in Panama</a> checklist covers what to sort out first.</p>
 
 <h2 id="lessons">What expats wish they'd known</h2>
 <p>We're interviewing people who have made the move to every region of Panama, and adding their lessons here as we go. The themes that come up most often so far:</p>
@@ -146,7 +147,8 @@ PAGES = [
 
 <h2 id="before-you-apply">Before you apply</h2>
 <ul>
-  <li>Most routes need a police record check, apostilled documents and Spanish translations.</li>
+  <li>Most routes need a police record check, apostilled documents and Spanish translations. See <a href="/residency-documents/">documents to bring for residency</a>.</li>
+  <li>Working remotely for a company abroad? See <a href="/remote-work-visa/">Panama's remote-worker visa</a>.</li>
   <li>Applications are filed through a Panamanian attorney, not by you directly.</li>
   <li>Citizens of Canada, the US and many European countries can usually visit as tourists for up to 180 days while preparing, but check your own nationality's current entry rules.</li>
 </ul>
@@ -254,7 +256,7 @@ PAGES = [
   <li><strong>Pacific beaches (Coronado):</strong> local clinics, with Panama City roughly an hour or more away depending on traffic.</li>
   <li><strong>Bocas del Toro:</strong> basic care on the islands; serious cases are usually flown to Panama City or David.</li>
 </ul>
-<p>We're adding a detailed hospital and clinic guide for each region, with what each one handles.</p>
+<p>For a step-by-step way to compare plans, see our <a href="/expat-health-insurance/">expat health insurance guide</a>.</p>
 
 <h2 id="medicines">Pharmacies and medicines</h2>
 <p>Pharmacies are common in towns of any size, and many medicines that need a prescription at home can be bought with less paperwork, though controlled drugs still need one. Bring a supply of your regular medications and their generic names when you move.</p>
@@ -297,6 +299,7 @@ PAGES = [
 
 <h2 id="tax">Tax basics</h2>
 <p>Panama uses a territorial tax system: in general, it taxes income earned in Panama, not income from abroad. That doesn't remove obligations at home. US citizens, for example, are taxed on worldwide income wherever they live, and other countries have their own residency rules. Speak to a tax adviser who understands both countries before you move.</p>
+<p>Retiring on US Social Security, CPP or OAS? See <a href="/retiring-on-a-pension/">retiring in Panama on a pension</a>.</p>
 """,
 "faq": [
 ("What currency does Panama use?",
@@ -326,7 +329,7 @@ PAGES = [
   <li><strong>Panamanian consular stamp</strong> on the endorsed certificate before travel.</li>
   <li><strong>Home quarantine notice</strong> sent to Panama's Ministry of Health at least three days before arrival, with your flight details.</li>
 </ol>
-<p>Pets normally complete a short home quarantine rather than staying in a facility. Requirements from Canada, the UK and Europe follow a similar pattern but differ in the details, and airlines have their own rules, so check with your vet and airline early. A pet relocation service can handle the paperwork if you'd rather not.</p>
+<p>Pets normally complete a short home quarantine rather than staying in a facility. Requirements from Canada, the UK and Europe follow a similar pattern but differ in the details, and airlines have their own rules, so check with your vet and airline early. A pet relocation service can handle the paperwork if you'd rather not. Our <a href="/moving-to-panama-with-pets/">step-by-step guide to moving with a dog or cat</a> has the full process.</p>
 
 <h2 id="household-goods">Ship your belongings or buy new?</h2>
 <ul>
@@ -348,8 +351,8 @@ PAGES = [
 <p class="notice"><strong>Get a free quote:</strong> <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">contenedorpro.com</a> &middot; WhatsApp <a href="https://wa.me/50764588475" rel="noopener">+507 6458-8475</a> &middot; <a href="mailto:info@contenedorpro.com">info@contenedorpro.com</a>. Get your quote before you book anything with a mover at home, and ask what's included door to door.</p>
 
 <h2 id="cars">Bringing a car</h2>
-<p>You can import a vehicle, but duties, shipping and paperwork often make it cheaper to buy in Panama, where most popular models are sold and serviced. If you do want to bring one, <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">ContenedorPro</a> handles vehicle imports with the paperwork. Pensionado holders have historically had vehicle import benefits; check the current terms before deciding.</p>
-<p>Visitors can usually drive on a valid foreign licence for a limited period (commonly 90 days); residents need to switch to a Panamanian licence.</p>
+<p>You can import a vehicle, but duties, shipping and paperwork often make it cheaper to buy in Panama, where most popular models are sold and serviced. If you do want to bring one, <a href="https://contenedorpro.com/?ref=PEDASI" rel="sponsored nofollow noopener" target="_blank">ContenedorPro</a> handles vehicle imports with the paperwork. Pensionado holders can import a car free of import duty every two years; see <a href="/shipping-a-car-to-panama/">shipping a car to Panama</a> for how it works.</p>
+<p>Visitors can usually drive on a valid foreign licence for a limited period (commonly 90 days); residents need to switch to a Panamanian licence. See <a href="/panama-drivers-licence/">getting a Panamanian driver's licence</a>.</p>
 
 <h2 id="online-shopping">Shopping online from the US</h2>
 <p>There's no home postal delivery in Panama as North Americans know it. Most expats use a local mailbox and courier company that gives you a Miami address: you order from Amazon or other US shops, the parcels are flown down together and delivered or held for pickup in Panama. Customs duty and 7% sales tax can apply to larger orders, so ask how your mailbox company charges.</p>
@@ -405,7 +408,16 @@ PAGES = [
   <li><strong>Season.</strong> Visit in the rainy season (roughly May to November in most of the country) as well as the dry season.</li>
 </ul>
 
-<p>Detailed guides to each region, written by people who live there, are on the way. Join the <a href="/free-checklist/">free checklist list</a> to hear when they're published.</p>
+<h2 id="town-guides">Town guides</h2>
+<ul>
+  <li><a href="/panama-city-neighbourhoods/">Panama City neighbourhoods for expats</a></li>
+  <li><a href="/living-in-coronado/">Living in Coronado and the Pacific beaches</a></li>
+  <li><a href="/living-in-boquete/">Living in Boquete</a></li>
+  <li><a href="/living-in-david-and-volcan/">Living in David and Volc&aacute;n</a></li>
+  <li><a href="/living-in-pedasi/">Living in Pedas&iacute; and the Azuero Peninsula</a></li>
+  <li><a href="/living-in-bocas-del-toro/">Living in Bocas del Toro</a></li>
+</ul>
+<p>Still deciding on the country? Compare <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a>, <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a>, or read our honest <a href="/pros-and-cons-of-living-in-panama/">pros and cons</a> and <a href="/is-panama-safe/">safety</a> guides.</p>
 """,
 "faq": [
 ("Where do most expats live in Panama?",
@@ -741,6 +753,7 @@ PAGES = [
 <ul>
   <li><strong>Cities and larger towns</strong> generally have fibre or cable internet from the same two companies, fast enough for video calls and streaming.</li>
   <li><strong>Rural areas</strong> may have only slow wireless service or none at all. Starlink satellite internet is available in Panama and is a common fix where nothing else reaches.</li>
+  <li><strong>Streaming and banking from home:</strong> see <a href="/vpn-and-streaming/">VPNs, streaming and online banking</a>.</li>
   <li><strong>Test before you sign a lease.</strong> If you work online, run a speed test at the property at a busy time of day, and ask what happens during power cuts.</li>
 </ul>
 """,
@@ -859,3 +872,7 @@ CHECKLIST = [
   "Begin the bank account application.",
 ]),
 ]
+
+# November 2026: town guides, comparisons and practical how-to pages.
+from content_new import NEW_PAGES  # noqa: E402
+PAGES.extend(NEW_PAGES)
