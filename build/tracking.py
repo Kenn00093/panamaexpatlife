@@ -9,7 +9,10 @@ Called from build.py's write() for each .html file. It:
      (tpx.lu links carry a fixed sub-ID, so each page needs its own link).
 
 Sub-ID format everywhere: <site code>-<page>, e.g. pvg-destinations-boquete.
-The home page is <site code>-home.
+The home page is <site code>-home. Travelpayouts sub-IDs add the brand:
+pvg-destinations-boquete-qeeq. When a new page reuses a tpx.lu link, create
+that page's own link in Travelpayouts (Tools > Links, the site's project, Sub ID
+as above) and add it to build/tpx_page_links.json.
 """
 import re
 import sys
@@ -23,6 +26,13 @@ TPX_SHARED_OK = {"gigsky.tpx.lu"}
 
 _TPX_PAGES = defaultdict(set)
 _ERRORS = []
+
+# Per-page Travelpayouts links: {"/page/path/": {"shared tpx.lu link": "this page's own link"}}.
+# Content files keep one link per brand; the build swaps in each page's own link here.
+import json as _json
+import os as _os
+_MAP_FILE = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "tpx_page_links.json")
+TPX_PAGE_LINKS = _json.load(open(_MAP_FILE, encoding="utf-8")) if _os.path.exists(_MAP_FILE) else {}
 
 
 def page_key(code, rel):
@@ -69,8 +79,15 @@ def tag_url(url, code, sub):
 _A = re.compile(r'<a\s[^>]*>', re.S)
 
 
+def page_path(rel):
+    p = re.sub(r"(^|/)index\.html$", "", rel.lstrip("/")).strip("/")
+    return "/" + (p + "/" if p else "")
+
+
 def tag_html(html, code, rel):
     sub = page_key(code, rel)
+    for old, new in TPX_PAGE_LINKS.get(page_path(rel), {}).items():
+        html = html.replace(f'href="{old}"', f'href="{new}"')
 
     def fix(m):
         tag = m.group(0)
