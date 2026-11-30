@@ -169,7 +169,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
   </div>
   <div class="wrap disclosure">
     <p>Panama Expat Life is run by a team affiliated with <a href="{PANAMA_PROPERTIES_URL}" rel="noopener">Panama Properties</a>, a licensed Panamanian real estate brokerage. Some links on this site are affiliate links. Everything here is general information, not legal, tax, immigration or medical advice.</p>
-    <p>&copy; 2026 Panama Expat Life</p>
+    <p>&copy; 2026 Panama Expat Life. Published by <a href="https://nortongm.com/" rel="noopener">NGM Holdings Inc</a>.</p>
   </div>
 </footer>
 </body>
