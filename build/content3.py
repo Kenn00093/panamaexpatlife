@@ -513,6 +513,7 @@ PAGES3 = [
   <li>Make sure it works on your TV or streaming stick, or on your router, not just your phone.</li>
   <li>Test it with your bank and streaming apps during your scouting trip.</li>
 </ul>
+<p>{NORDVPN} is one widely used choice, with servers in the US, Canada and the UK and apps for phones, computers and most streaming devices.</p>
 
 <h2 id="internet">Internet in Panama</h2>
 <ul>
