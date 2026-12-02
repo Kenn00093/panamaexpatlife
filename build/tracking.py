@@ -21,6 +21,8 @@ from collections import defaultdict
 
 # Networks whose reports only show one referral code per site (no sub-ID field).
 SITE_LEVEL_ONLY = {"contenedorpro.com", "travelingmailbox.com", "www.italki.com", "www.shipito.com"}
+# CJ Affiliate click domains.
+CJ_HOSTS = {"www.anrdoezrs.net", "www.jdoqocy.com", "www.tkqlhce.com", "www.dpbolvw.net", "www.kqzyfj.com"}
 # Travelpayouts brands that only offer ready-made links (no per-page sub-ID possible).
 TPX_SHARED_OK = {"gigsky.tpx.lu"}
 
@@ -69,6 +71,8 @@ def tag_url(url, code, sub):
         return _set(url, subId1=sub), "page"
     if host == "www.internationalinsurance.com" and "a_bid=" in url:
         return _set(url, utm_campaign=sub), "page"
+    if host in CJ_HOSTS and "/click-" in url:  # CJ Affiliate (sid = page sub-ID)
+        return _set(url, sid=sub), "page"
     if host.endswith("tpx.lu"):
         return url, "tpx"
     if host in SITE_LEVEL_ONLY:
