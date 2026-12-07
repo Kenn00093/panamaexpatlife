@@ -659,6 +659,7 @@ PAGES = [
   <li><strong>Trip cancellation and interruption</strong> are optional. They're worth considering if you've prepaid flights and rentals you can't get back.</li>
 </ul>
 <p>One option to compare is <a href="https://safetywing.com/nomad-insurance?referenceID=26645558&amp;utm_source=26645558&amp;utm_medium=Ambassador" rel="sponsored nofollow noopener" target="_blank">SafetyWing Nomad Insurance</a>, which is built for longer trips and can be bought for as long as you need. Check its medical limit, age limits and pre-existing condition rules against the list above before you buy.</p>
+<p>If you fly several times a year, an annual membership from <a href="https://airhelp.tpx.lu/QGeu1nHU" rel="sponsored nofollow noopener" target="_blank">AirHelp (AirHelp+ or TravelPass)</a> can sit alongside your policy. It pays set amounts for covered flight disruptions and lowers or removes AirHelp's fee when you claim airline compensation, and some plans add Fast Track and airport lounge access. Most plans don't include medical cover, so it doesn't replace the insurance above.</p>
 <!-- AFFILIATE: VisitorsCoverage / Insubuy comparison link -->
 
 <h2 id="when-to-buy">When to buy</h2>
@@ -817,7 +818,7 @@ PAGES = [
 </ul>
 
 <h2 id="delays">If your flight is delayed or cancelled</h2>
-<p>Depending on the airline and route, passenger rules in Canada, the EU and the UK can entitle you to compensation for long delays, cancellations or being bumped from an overbooked flight, sometimes years after the trip. You can claim from the airline yourself for free. A claims service such as <a href="https://airhelp.tpx.lu/cc7eRN6U" rel="sponsored nofollow noopener" target="_blank">AirHelp</a> or <a href="https://compensair.tpx.lu/py7snf29" rel="sponsored nofollow noopener" target="_blank">Compensair</a> checks whether you qualify and handles the claim for a share of any payout.</p>
+<p>Depending on the airline and route, passenger rules in Canada, the EU and the UK can entitle you to compensation for long delays, cancellations or being bumped from an overbooked flight, sometimes years after the trip. You can claim from the airline yourself for free. A claims service such as <a href="https://airhelp.tpx.lu/cc7eRN6U" rel="sponsored nofollow noopener" target="_blank">AirHelp</a> or <a href="https://compensair.tpx.lu/py7snf29" rel="sponsored nofollow noopener" target="_blank">Compensair</a> checks whether you qualify and handles the claim for a share of any payout. If you fly often, AirHelp's yearly memberships, <a href="https://airhelp.tpx.lu/fGgdu4aU" rel="sponsored nofollow noopener" target="_blank">AirHelp+ and TravelPass</a>, lower or remove that fee and pay set amounts for covered disruptions.</p>
 
 <h2 id="getting-around">Reaching the regions</h2>
 <table>
