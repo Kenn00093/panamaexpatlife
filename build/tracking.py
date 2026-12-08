@@ -73,6 +73,8 @@ def tag_url(url, code, sub):
         return _set(url, utm_campaign=sub), "page"
     if host in CJ_HOSTS and "/click-" in url:  # CJ Affiliate (sid = page sub-ID)
         return _set(url, sid=sub), "page"
+    if host == "genki.world" and "with=" in url:  # Genki: commission tracked by the with= code (site level); UTMs carry the page
+        return _set(url, utm_source=code, utm_content=sub), "site"
     if host.endswith("tpx.lu"):
         return url, "tpx"
     if host in SITE_LEVEL_ONLY:
