@@ -31,5 +31,5 @@ NAV = [
 # every promo points to the guide page, which offers a launch-notice sign-up.
 GUIDE_PATH = "/relocation-guide/"
 GUIDE_NAME = "The Panama Relocation Guide"
-GUIDE_BUY_URL = ""   # set to the checkout link at launch
-GUIDE_PRICE = ""     # e.g. "US$49" at launch
+GUIDE_BUY_URL = "https://buy.polar.sh/polar_cl_UeJMjc1v50RYRywd2YM0SNMusey9kPydiAeuE27jM0r"
+GUIDE_PRICE = "US$49"
