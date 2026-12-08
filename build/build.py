@@ -376,12 +376,12 @@ def guide_box(slug):
 
 
 GUIDE_SECTIONS = [
-    ("Planning the move", ["Why Panama, and the honest trade-offs", "A 12-month move timeline", "Leaving Canada or the US cleanly: tax, pensions, health cover and banks", "Choosing where to live, region by region", "Safety, weather and natural hazards"]),
-    ("Residency and legal", ["Residency visas, and how to keep your residency", "The lawyers we use, by region", "Wills and estate planning"]),
+    ("Planning the move", ["Why Panama, and the honest trade-offs", "A 12-month move timeline", "Leaving Canada or the US cleanly: tax, pensions, health cover and banks", "Choosing where to live, region by region", "Safety, weather and natural hazards", "Scams that target expats"]),
+    ("Residency and legal", ["Residency visas, and how to keep your residency", "Becoming a Panamanian citizen", "The lawyers we use, by region", "Wills and estate planning", "If someone dies in Panama", "Marriage, partners and family law", "Owning a firearm"]),
     ("Money", ["Banking and moving money", "Taxes in Panama", "Working and doing business in Panama", "Cost of living, with monthly budgets", "Budgeting for the move itself"]),
     ("Health", ["Health insurance and the broker we use", "Private hospitals and clinics in every region", "Pharmacies and medications", "Ageing in Panama"]),
-    ("Home", ["Housing: scouting before you buy, and renting", "Buying property in Panama: titles, due diligence, closing costs and financing", "Property management", "Hiring household help", "Home and auto insurance"]),
-    ("The move itself", ["Moving your belongings: pulling, not pushing, your shipment", "Pets", "Driving, Uber, buses and domestic flights", "Phones, internet and utilities", "Plumbers, electricians and handymen"]),
+    ("Home", ["Housing: scouting before you buy, and renting", "Buying property in Panama: titles, due diligence, escrow, closing costs and financing", "Renting out your home", "Property management", "Hiring household help", "Home and auto insurance", "Home security", "Solar and backup power"]),
+    ("The move itself", ["What to bring and what to buy here", "Moving your belongings: pulling, not pushing, your shipment", "Pets", "Driving, Uber, buses and domestic flights", "Travelling from Panama", "Phones, internet and utilities", "Plumbers, electricians and handymen"]),
     ("Settling in", ["Learning Spanish", "Families: schools and kids", "Shopping and daily life", "Community and social life", "Culture and etiquette", "Adjusting to life in Panama", "Your first 30 days"]),
     ("Reference", ["Your yearly calendar", "Common concerns, answered", "A printable emergency sheet", "Your contacts at a glance: every recommended contact in one directory"]),
 ]
@@ -393,7 +393,7 @@ def guide_page():
         + "".join(f"<li>{x}</li>" for x in items) + "</ul></section>"
         for i, (name, items) in enumerate(GUIDE_SECTIONS))
     if GUIDE_BUY_URL:
-        buy = f"""<div class="signup"><p><strong>Available now{(' for ' + GUIDE_PRICE) if GUIDE_PRICE else ''}.</strong> Instant PDF download.</p><p>{guide_cta()}</p></div>"""
+        buy = f"""<div class="signup"><p><strong>Available now{(' for ' + GUIDE_PRICE) if GUIDE_PRICE else ''}.</strong> Instant PDF download after checkout.</p><p>{guide_cta()}</p></div>"""
     elif KIT_FORM_ID:
         buy = f"""
       <form class="signup" action="https://app.kit.com/forms/{KIT_FORM_ID}/subscriptions" method="post">
@@ -418,7 +418,7 @@ def guide_page():
   </div>
   <div class="wrap prose prose-narrow">
     <h2 id="why">Why a paid guide?</h2>
-    <p>This website covers the basics for free. The guide is what we'd hand a friend who's serious about moving: more than 40 chapters and about 90 pages, written by a team that lives in Panama City, Pedas&iacute;, Boquete and beyond.</p>
+    <p>This website covers the basics for free. The guide is what we'd hand a friend who's serious about moving: 49 sections and more than 130 pages, written by a team that lives in Panama City, Pedas&iacute;, Boquete and beyond.</p>
     <ul>
       <li><strong>Vetted local contacts in every chapter.</strong> Lawyers by region and specialty, the health insurance broker we use, private hospitals with phone numbers, movers, a pet relocation company, car dealers, mechanics, drivers, builders, architects, property managers, plumbers, electricians and more.</li>
       <li><strong>Real numbers.</strong> Monthly budgets for city, beach and highland living, a one-time moving budget, closing costs, taxes, bus fares and domestic flight prices.</li>
@@ -437,6 +437,12 @@ def guide_page():
                "name": GUIDE_NAME, "isPartOf": {"@id": SITE_URL + "/#website"},
                "about": {"@type": "Country", "name": "Panama"}},
               breadcrumb([("Home", "/"), ("The relocation guide", GUIDE_PATH)])]
+    if GUIDE_BUY_URL and GUIDE_PRICE:
+        schema.append({"@type": "Product", "@id": SITE_URL + GUIDE_PATH + "#product", "name": GUIDE_NAME,
+                       "description": "Downloadable PDF guide to moving to Panama, with vetted local contacts in every region.",
+                       "brand": {"@type": "Brand", "name": "Panama Expat Life"},
+                       "offers": {"@type": "Offer", "price": GUIDE_PRICE.replace("US$", ""), "priceCurrency": "USD",
+                                  "availability": "https://schema.org/InStock", "url": SITE_URL + GUIDE_PATH}})
     return layout(path=GUIDE_PATH, title=f"{GUIDE_NAME}: Moving to Panama, Step by Step",
                   description="A complete, downloadable guide to moving to Panama: step-by-step plan, real costs, and the vetted lawyers, doctors, movers and local contacts we use in every region.",
                   body=body, schema=schema)
