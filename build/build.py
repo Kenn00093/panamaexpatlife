@@ -341,7 +341,7 @@ GUIDE_HOOKS = {
     "healthcare": "The guide lists private hospitals and clinics by region with phone numbers, the insurance broker we use, ambulances and air ambulance, and an emergency sheet to print.",
     "money": "The guide covers opening an account, moving large sums, taxes in Panama and at home, and the banks we recommend, with contact details.",
     "moving": "The guide names the movers and the pet relocation company we trust, with what it really costs to bring a pet.",
-    "where-to-live": "The guide adds trusted local contacts in each region: lawyers, builders, mechanics, plumbers and electricians, property managers and more.",
+    "where-to-live": "The guide adds trusted local contacts in each region: lawyers, mechanics, plumbers and electricians, property managers and more.",
     "housing": "The guide's buying section covers title types, due diligence, closing costs, financing and owner financing, with a step-by-step process.",
     "where-to-stay": "Scouting soon? The guide has the full relocation plan, plus local contacts in every area you'll visit.",
     "renting-a-car": "The guide covers buying a car, the dealers and mechanics we use, drivers, buses and domestic flights.",
@@ -413,14 +413,14 @@ def guide_page():
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">The relocation guide</li></ol></nav>
     <p class="kicker">The full guide</p>
     <h1>{GUIDE_NAME}</h1>
-    <p class="lead">Everything you need to move to Panama, in one download: a step-by-step plan from leaving home to your first year, the real costs, and the lawyers, doctors, brokers, movers, builders and tradespeople we actually use, with their phone numbers.</p>
+    <p class="lead">Everything you need to move to Panama, in one download: a step-by-step plan from leaving home to your first year, the real costs, and the lawyers, doctors, brokers, movers and tradespeople we actually use, with their phone numbers.</p>
     {buy}
   </div>
   <div class="wrap prose prose-narrow">
     <h2 id="why">Why a paid guide?</h2>
     <p>This website covers the basics for free. The guide is what we'd hand a friend who's serious about moving: 49 sections and more than 130 pages, written by a team that lives in Panama City, Pedas&iacute;, Boquete and beyond.</p>
     <ul>
-      <li><strong>Vetted local contacts in every chapter.</strong> Lawyers by region and specialty, the health insurance broker we use, private hospitals with phone numbers, movers, a pet relocation company, car dealers, mechanics, drivers, builders, architects, property managers, plumbers, electricians and more.</li>
+      <li><strong>Vetted local contacts in every chapter.</strong> Lawyers by region and specialty, the health insurance broker we use, private hospitals with phone numbers, movers, a pet relocation company, car dealers, mechanics, drivers, architects, property managers, plumbers, electricians and more.</li>
       <li><strong>Real numbers.</strong> Monthly budgets for city, beach and highland living, a one-time moving budget, closing costs, taxes, bus fares and domestic flight prices.</li>
       <li><strong>The parts other guides skip.</strong> Leaving Canada or the US cleanly, wills and probate, hiring household help legally, keeping your residency, ageing in Panama and adjusting to life here.</li>
       <li><strong>Reference pages you'll keep using:</strong> a yearly calendar, a printable emergency sheet and a directory of every contact in the guide.</li>
