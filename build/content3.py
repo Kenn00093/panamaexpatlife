@@ -238,7 +238,8 @@ PAGES3 = [
 </ul>
 
 <h2 id="compare">Getting quotes</h2>
-<p>A broker can compare several insurers at once at no extra cost to you. For international plans, {ICI} compares plans from insurers such as Cigna, GeoBlue, IMG and William Russell and gives free quotes. For a scouting trip or your first months as a remote worker, {SAFETYWING} is a flexible option you can start and stop.</p>
+<p>A broker can compare several insurers at once at no extra cost to you. For international plans, {ICI} compares plans from insurers such as Cigna, GeoBlue, IMG and William Russell and gives free quotes. If you are 55 or younger, {GENKI_NATIVE} is international health insurance you can apply for online, even if you are already abroad. It has no fixed end date, lets you choose any doctor or hospital, and covers the US for emergencies only.</p>
+<p>For a scouting trip or your first months as a remote worker, {SAFETYWING} and {GENKI_TRAVELER} are flexible options you can start and stop. Genki Traveler accepts people up to 69 and covers up to 12 months, which suits the months before your long-term plan begins.</p>
 <p>The remote-worker visa requires health insurance valid in Panama; see our <a href="/remote-work-visa/">remote-work visa</a> guide.</p>
 
 <h2 id="tips">Tips from expats</h2>
@@ -622,7 +623,7 @@ PAGES3 = [
 
 <h2 id="setup">Setting up to work from Panama</h2>
 <ul>
-  <li><strong>Insurance:</strong> {SAFETYWING} is built for remote workers and is a common choice for the first months; for longer stays, compare international plans in our <a href="/expat-health-insurance/">health insurance</a> guide.</li>
+  <li><strong>Insurance:</strong> {SAFETYWING} and {GENKI_TRAVELER} are built for remote workers and are common choices for the first months; for longer stays, compare international plans in our <a href="/expat-health-insurance/">health insurance</a> guide.</li>
   <li><strong>Data from day one:</strong> an eSIM from {AIRALO}, {SAILY} or {GIGSKY}.</li>
   <li><strong>Getting paid:</strong> {WISE_NOMAD} holds and converts several currencies with low fees.</li>
   <li><strong>Internet:</strong> fibre is common in Panama City and larger towns; see <a href="/vpn-and-streaming/">VPNs and streaming</a> and <a href="/phones-and-internet/">phones and internet</a>.</li>
