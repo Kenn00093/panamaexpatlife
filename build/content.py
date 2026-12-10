@@ -10,6 +10,7 @@ Use Canadian/British spelling: neighbourhood, colour, centre, licence (noun).
 """
 
 from config import PANAMA_PROPERTIES_BUY_URL, PANAMA_PROPERTIES_URL
+from booking import booking_link
 
 # ---------------------------------------------------------------------------
 # Section pages
@@ -489,7 +490,7 @@ PAGES = [
 "related": ["where-to-live", "residency", "money"],
 },
 
-# ---------------------------------------------------------------- WHERE TO STAY (draft, no hotel links yet)
+# ---------------------------------------------------------------- WHERE TO STAY (Booking.com via CJ added 10 Dec 2026)
 # AFFILIATE: GigSky, Compensair (Travelpayouts), Traveling Mailbox on Moving, ICI on Travel insurance added 28 Nov 2026.
 # AFFILIATE: Preply (Impact, link preply.sjv.io/c/8337838/1987575/24422) added next to italki Nov 2026.
 # AFFILIATE: GetYourGuide (direct, partner_id FSCTQJQ) and Viator (direct, pid P00334768, mcid 42383) tour links added Nov 2026.
@@ -519,6 +520,8 @@ PAGES = [
 <p><strong>Test while you're there:</strong> rush-hour traffic, the drive to the hospital you'd use, and an evening walk around the neighbourhood.</p>
 <p><strong>Worth a day off the checklist:</strong> a <a href="https://www.getyourguide.com/panama-city-l811/panama-canal-tour-agua-clara-gatun-locks-t443749/?partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">Panama Canal tour to the Agua Clara locks</a>, a <a href="https://www.getyourguide.com/s/?q=San%20Blas&amp;partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">San Blas islands day trip</a>, or browse <a href="https://www.getyourguide.com/panama-city-l811/?partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">other Panama City tours on GetYourGuide</a> or <a href="https://www.viator.com/searchResults/all?text=Panama%20City&amp;pid=P00334768&amp;mcid=42383&amp;medium=link" rel="sponsored nofollow noopener" target="_blank">on Viator</a>.</p>
 
+<p><strong>Book a base:</strong> compare places to stay in Casco Viejo, El Cangrejo and the rest of the city on """ + booking_link("Panama City, Panama", "Booking.com") + """.</p>
+
 <h2 id="pacific-beaches">Pacific beaches</h2>
 <p>The beach towns about an hour or so west of the city along the Pan-American Highway are among the driest parts of the country and have the largest beach expat community.</p>
 <ul>
@@ -527,8 +530,12 @@ PAGES = [
 </ul>
 <p><strong>Test while you're there:</strong> the drive to Panama City at a busy time, weekday versus weekend crowds, and how far the nearest hospital is.</p>
 
+<p><strong>Book a base:</strong> compare places to stay in Coronado, Gorgona and San Carlos on """ + booking_link("Coronado, Panama", "Booking.com") + """.</p>
+
 <h2 id="el-valle">El Valle de Ant&oacute;n</h2>
 <p>A mountain valley about two hours from the city, with cooler air and a small-town feel. Stay close to the centre and the market so you can walk, and check how you'd reach the beaches and the city for errands.</p>
+
+<p><strong>Book a base:</strong> compare places to stay in El Valle on """ + booking_link("El Valle de Antón, Panama", "Booking.com") + """.</p>
 
 <h2 id="chiriqui-highlands">Boquete and the Chiriqu&iacute; highlands</h2>
 <p>Spring-like weather and Panama's best-known mountain expat community. Fly or drive to David, the provincial city, then head up into the hills.</p>
@@ -539,6 +546,8 @@ PAGES = [
 <p><strong>Test while you're there:</strong> the wind and rain in the season you visit, the drive down to David for hospitals and big shops, and how your clothes and home would cope with the damp.</p>
 <p><strong>Worth a morning:</strong> a coffee farm tour is the classic Boquete outing. See <a href="https://www.getyourguide.com/s/?q=Boquete&amp;partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">Boquete tours on GetYourGuide</a> or <a href="https://www.viator.com/searchResults/all?text=Boquete&amp;pid=P00334768&amp;mcid=42383&amp;medium=link" rel="sponsored nofollow noopener" target="_blank">on Viator</a>.</p>
 
+<p><strong>Book a base:</strong> compare places to stay in Boquete, Volcán and Cerro Punta on """ + booking_link("Boquete, Panama", "Booking.com") + """.</p>
+
 <h2 id="azuero">Pedas&iacute; and the Azuero Peninsula</h2>
 <p>Traditional Panamanian small towns, surf beaches and a slower pace, about five hours' drive from the city. Fewer expats live here than in Boquete or Coronado, so Spanish matters more.</p>
 <ul>
@@ -547,10 +556,14 @@ PAGES = [
 </ul>
 <p><strong>Test while you're there:</strong> the drive to Chitr&eacute; or Las Tablas for services, internet speed where you'd live, and how quiet the low season feels.</p>
 
+<p><strong>Book a base:</strong> compare places to stay in Pedasí, Las Tablas and Chitré on """ + booking_link("Pedasí, Panama", "Booking.com") + """.</p>
+
 <h2 id="caribbean">Bocas del Toro</h2>
 <p>Caribbean island living, with water taxis instead of roads for many trips. Stay on <strong>Isla Col&oacute;n</strong>, the main island, to judge services and daily life, then spend a night or two on a quieter island if that's the lifestyle you're after.</p>
 <p><strong>Test while you're there:</strong> how you'd get groceries, healthcare and flights to the city, and the wetter weather, which can come in any month.</p>
 <p><strong>Worth a day:</strong> a boat tour of the islands and snorkelling spots. See <a href="https://www.getyourguide.com/s/?q=Bocas%20del%20Toro&amp;partner_id=FSCTQJQ&amp;utm_medium=online_publisher" rel="sponsored nofollow noopener" target="_blank">Bocas del Toro tours on GetYourGuide</a> or <a href="https://www.viator.com/searchResults/all?text=Bocas%20del%20Toro&amp;pid=P00334768&amp;mcid=42383&amp;medium=link" rel="sponsored nofollow noopener" target="_blank">on Viator</a>.</p>
+
+<p><strong>Book a base:</strong> compare places to stay in Isla Colón and the other islands on """ + booking_link("Bocas del Toro, Panama", "Booking.com") + """.</p>
 
 <h2 id="longer-stays">After the scouting trip</h2>
 <p>Spend one to three weeks in each area on your shortlist before you buy. See <a href="/housing/">Housing</a> for how buying works, and what to check if you rent long-term, and our <a href="/free-checklist/">free move checklist</a> for what to do when.</p>

@@ -2,7 +2,7 @@
 
 Same page format as content.py. Canadian/British spelling. Affiliate links carry
 rel="sponsored nofollow noopener" and open in a new tab; the page template adds the one
-disclosure line automatically. No hotel links yet: town pages point to /where-to-stay/.
+disclosure line automatically. Town pages carry a Booking.com (CJ) search for that town.
 """
 
 from config import PANAMA_PROPERTIES_URL
@@ -47,7 +47,17 @@ def pp(path, label):
 CHECKLIST_LINE = ('<p class="notice">Planning a scouting trip? Get our <a href="/free-checklist/">free month-by-month '
                   'Panama move checklist</a> first, so you know what to look at while you are there.</p>')
 
-STAY_SECTION = """
+BOOKING_LINE = ('<p>For your first stay, compare {what} on {link}: it shows recent guest reviews and the '
+                'cancellation terms before you book. Choose one with a kitchen so you can shop like a local.</p>')
+
+
+def stay_section(place, what):
+    """Scouting section for town pages, with a Booking.com (CJ) search for that town."""
+    from booking import booking_link
+    return STAY_TEXT + BOOKING_LINE.format(what=what, link=booking_link(place, "Booking.com")) + "\n"
+
+
+STAY_TEXT = """
 <h2 id="scouting">Scouting the town before you commit</h2>
 <p>Spend one to three weeks living here the way you would as a resident: shop for groceries, sit in traffic, visit the clinic you would use and come back in the rainy season. Our <a href="/where-to-stay/">where to stay on a scouting trip</a> guide covers the kind of base that works best in each region.</p>
 """
@@ -82,7 +92,7 @@ PAGES2 = [
 
 <h2 id="getting-around">Getting around</h2>
 <p>Most residents drive. Buses run regularly between Boquete and David, and taxis are easy to find in town. David's airport has domestic flights to Panama City, and the drive to the capital takes most of a day. For a scouting trip, a rental car from David is the easiest option; compare rates on {DISCOVERCARS} or {QEEQ}. For a day out while you are there, see {GYG_BOQUETE}.</p>
-""" + STAY_SECTION + """
+""" + stay_section("Boquete, Panama", "places to stay in Boquete") + """
 <h2 id="buying">If you decide to buy</h2>
 <p>Can't decide between mountains and beach? Read <a href="/boquete-vs-coronado/">Boquete vs Coronado</a>. Many people rent while they learn the area, then buy. If you are ready to look at homes, {PP_BOQUETE} has local agents who live and work in Boquete. Always use your own independent lawyer and buy only titled property.</p>
 """,
@@ -126,7 +136,7 @@ PAGES2 = [
 
 <h2 id="getting-around">Getting around</h2>
 <p>From Tocumen airport, book a transfer ahead with {KIWITAXI} or {WELCOME}, or pick up a rental car and drive out. Compare cars on {DISCOVERCARS} or {ECONOMYBOOKINGS}; see our <a href="/renting-a-car/">renting a car</a> guide for insurance and tolls.</p>
-""" + STAY_SECTION + """
+""" + stay_section("Coronado, Panama", "places to stay in Coronado") + """
 <h2 id="buying">If you decide to buy</h2>
 <p>When you are ready to look at homes or condos, {PP_CORONADO} covers Coronado, Chame and San Carlos. Use your own independent lawyer and buy only titled property.</p>
 """,
@@ -179,7 +189,7 @@ PAGES2 = [
 
 <h2 id="settling">Settling in</h2>
 <p>Want island quiet with the city close by? See our guide to living on Taboga and Contadora. Uber and taxis are easy to use, and the Metro covers several central areas. Get a local SIM or eSIM from {AIRALO} or {SAILY} before you land so maps and ride apps work straight away; see our <a href="/phones-and-internet/">phones and internet</a> guide. To get to know the city on a scouting trip, browse {GYG_CITY}.</p>
-""" + STAY_SECTION + """
+""" + stay_section("Panama City, Panama", "apartments and hotels in Panama City") + """
 <h2 id="buying">If you decide to buy</h2>
 <p>For condos and homes in the city, see {PP_CITY}. Check the building's fees, reserve fund and management before you sign anything.</p>
 """,
@@ -229,7 +239,7 @@ PAGES2 = [
 
 <h2 id="getting-around">Getting around</h2>
 <p>You will want a car here. Rent one in Panama City and enjoy the drive down; compare prices on {DISCOVERCARS} or {QEEQ}, and read our <a href="/renting-a-car/">renting a car</a> guide first.</p>
-""" + STAY_SECTION + """
+""" + stay_section("Pedasí, Panama", "places to stay in Pedasí") + """
 <h2 id="buying">If you decide to buy</h2>
 <p>For homes, lots and beach properties, see {PP_PEDASI} and {PP_AZUERO}. Use your own independent lawyer, and buy only titled property: some coastal land in Panama is held as possession rights rather than full title.</p>
 """,
@@ -274,7 +284,7 @@ PAGES2 = [
 
 <h2 id="insurance">Insurance matters more here</h2>
 <p>Because serious care means a flight, check that your health insurance covers medical evacuation within Panama. See our <a href="/expat-health-insurance/">expat health insurance</a> guide, and for scouting trips, our <a href="/travel-insurance/">travel insurance</a> guide.</p>
-""" + STAY_SECTION,
+""" + stay_section("Bocas del Toro, Panama", "places to stay on Isla Colón"),
 "faq": [
 ("Is Bocas del Toro a good place to live?",
  "It suits people who love the water and an island pace and can live with rain, occasional utility cuts and limited healthcare. It is a harder fit for anyone with ongoing medical needs."),
@@ -328,7 +338,7 @@ PAGES2 = [
 
 <h2 id="getting-around">Getting around</h2>
 <p>A car makes life in Chiriquí much easier. For a scouting trip, pick one up at David's airport; compare {DISCOVERCARS} and {ECONOMYBOOKINGS}. See also our <a href="/living-in-boquete/">Boquete</a> guide.</p>
-""" + STAY_SECTION,
+""" + stay_section("David, Chiriquí, Panama", "places to stay in David, Volcán and Boquete"),
 "faq": [
 ("Is Volcán cheaper than Boquete?",
  "Usually, yes. Housing and land in Volcán generally cost less than in Boquete, and the expat community is smaller. Services are more limited and David's hospitals are about an hour away."),
