@@ -5,6 +5,7 @@ answer engines download. Run:  python3 build/build.py
 """
 
 import html
+import re
 import tracking
 import json
 import shutil
@@ -132,6 +133,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
         {nav_html(current)}
       </ul>
     </nav>
+    {header_cta(path)}
   </div>
 </header>
 <main id="main">
@@ -142,8 +144,8 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
     <div>
       <p class="footer-brand">Panama Expat Life</p>
       <p>{SITE_TAGLINE}. Written by a team that lives and works across Panama.</p>
-      <p><a class="btn btn-small" href="/free-checklist/">Get the free move checklist</a></p>
-      <p><a href="{GUIDE_PATH}">{GUIDE_NAME}</a>: every contact, cost and step in one download</p>
+      <p><a class="btn btn-small" href="{GUIDE_PATH}">Get the relocation guide{(' &middot; ' + GUIDE_PRICE) if GUIDE_PRICE else ''}</a></p>
+      <p>Not ready yet? <a href="/free-checklist/">Get the free move checklist</a>.</p>
     </div>
     <div>
       <p class="footer-head">Guides</p>
@@ -245,6 +247,7 @@ def section_page(p):
     path = f"/{p['slug']}/"
     p = dict(p)
     p["body"], _ = link_page(path, p["body"])
+    p["body"] = insert_inline_guide(p["body"], p["slug"])
     key = SECTION_OF[p["slug"]]
     hub = hub_path(key)
     checked = page_date(p)
@@ -272,6 +275,7 @@ def section_page(p):
     <aside class="toc" aria-label="On this page">
       <p class="toc-head">On this page</p>
       <ol>{toc_html}<li><a href="#faq">Common questions</a></li></ol>
+      {toc_guide_card()}
     </aside>
     <div class="prose">
       {p['body']}
@@ -322,14 +326,18 @@ def section_page(p):
 
 
 def cta_band():
-    return """
+    price = f" &middot; {GUIDE_PRICE}" if GUIDE_PRICE else ""
+    return f"""
   <section class="cta-band" aria-labelledby="cta-title">
     <div class="wrap cta-inner">
       <div>
-        <h2 id="cta-title">Planning a move? Start with the checklist.</h2>
-        <p>A free, month-by-month timeline from twelve months out to your first week in Panama.</p>
+        <h2 id="cta-title">Serious about moving? Get the whole plan in one download.</h2>
+        <p>Every step, every cost and the lawyers, doctors, movers and tradespeople we actually use, region by region.</p>
       </div>
-      <a class="btn" href="/free-checklist/">Get the free checklist</a>
+      <div class="cta-actions">
+        <a class="btn" href="{GUIDE_PATH}">Get the relocation guide{price}</a>
+        <a class="cta-alt" href="/free-checklist/">Or start with the free checklist</a>
+      </div>
     </div>
   </section>"""
 
@@ -361,16 +369,62 @@ def guide_cta(label="See what's inside"):
     return f'<a class="btn" href="{GUIDE_PATH}">{label}</a>'
 
 
+def header_cta(path):
+    if path == GUIDE_PATH:
+        return ""
+    price = f" &middot; {GUIDE_PRICE}" if GUIDE_PRICE else ""
+    return f'<a class="btn btn-small header-cta" href="{GUIDE_PATH}">Get the guide{price}</a>'
+
+
+def guide_cover(small=False):
+    cls = "guide-cover guide-cover-small" if small else "guide-cover"
+    return f"""<div class="{cls}" aria-hidden="true">
+      <img src="/brand/logo-round-stamp-512.png" width="96" height="96" alt="">
+      <span class="gc-brand">Panama Expat Life</span>
+      <span class="gc-title">Relocation Guide</span>
+      <span class="gc-sub">Moving to Panama, step by step</span>
+      <span class="gc-foot">49 sections &middot; 130+ pages &middot; PDF</span>
+    </div>"""
+
+
+def toc_guide_card():
+    price = f" &middot; {GUIDE_PRICE}" if GUIDE_PRICE else ""
+    return f"""<div class="toc-guide">
+        <p class="toc-guide-title">{GUIDE_NAME}</p>
+        <p>Every step, cost and vetted local contact, in one PDF.</p>
+        <p><a class="btn btn-small" href="{GUIDE_PATH}">See what's inside{price}</a></p>
+      </div>"""
+
+
+def insert_inline_guide(body, slug):
+    """Compact guide box just before the third H2 (or the last one on short pages)."""
+    heads = [m.start() for m in re.finditer(r'<h2 id="', body)]
+    if len(heads) < 2:
+        return body
+    at = heads[2] if len(heads) > 3 else heads[-1]
+    hook = GUIDE_HOOKS.get(slug, "Every contact, cost and step for moving to Panama, in one download.")
+    box = f"""<aside class="guide-inline" aria-label="{GUIDE_NAME}">
+      <p class="guide-inline-kicker">From the full guide</p>
+      <p>{hook}</p>
+      <p><a href="{GUIDE_PATH}">See what's inside the relocation guide &rarr;</a></p>
+    </aside>
+"""
+    return body[:at] + box + body[at:]
+
+
 def guide_box(slug):
     hook = GUIDE_HOOKS.get(slug, "Every contact, cost and step for moving to Panama, in one download.")
     soon = "" if GUIDE_BUY_URL else ' <span class="guide-soon">Launching soon</span>'
     return f"""
   <aside class="wrap guide-box" aria-label="{GUIDE_NAME}">
     <div class="guide-box-inner">
-      <p class="kicker">The full guide{soon}</p>
-      <p class="guide-box-title">{GUIDE_NAME}</p>
-      <p>{hook}</p>
-      <p>{guide_cta()}</p>
+      {guide_cover(small=True)}
+      <div>
+        <p class="kicker">The full guide{soon}</p>
+        <p class="guide-box-title">{GUIDE_NAME}</p>
+        <p>{hook}</p>
+        <p class="guide-box-actions">{guide_cta()} <a href="{GUIDE_PATH}">See what's inside</a></p>
+      </div>
     </div>
   </aside>"""
 
@@ -387,13 +441,22 @@ GUIDE_SECTIONS = [
 ]
 
 
+GUIDE_FAQ = [
+    ("What format is the guide?", "A PDF you download straight after checkout. It works on a phone, tablet or computer, and you can print the reference pages."),
+    ("Is it a subscription?", "No. It's a one-time payment."),
+    ("How is it different from this website?", "The website covers the basics for free. The guide adds the step-by-step plan, real budgets and, above all, the named local contacts we use in every region, with phone numbers."),
+    ("Does it cover my region?", "Yes. It covers every area where expats commonly live, from Panama City and the Pacific beaches to Boquete, Volc&aacute;n, the Azuero Peninsula, Santa Catalina and Bocas del Toro."),
+    ("Is this legal or tax advice?", "No. It's general information written by people who live here. For your own residency, tax or legal matters, use a qualified professional; the guide tells you who we use."),
+]
+
+
 def guide_page():
     groups = "".join(
         f'<section class="check-group" aria-labelledby="g-{i}"><h3 id="g-{i}">{name}</h3><ul>'
         + "".join(f"<li>{x}</li>" for x in items) + "</ul></section>"
         for i, (name, items) in enumerate(GUIDE_SECTIONS))
     if GUIDE_BUY_URL:
-        buy = f"""<div class="signup"><p><strong>Available now{(' for ' + GUIDE_PRICE) if GUIDE_PRICE else ''}.</strong> Instant PDF download after checkout.</p><p>{guide_cta()}</p></div>"""
+        buy = f"""<div class="signup buy-box"><p><strong>Available now{(' for ' + GUIDE_PRICE) if GUIDE_PRICE else ''}.</strong> One-time payment, instant PDF download after checkout.</p><p>{guide_cta()}</p><p class="small">Secure checkout by Polar. Cards accepted.</p></div>"""
     elif KIT_FORM_ID:
         buy = f"""
       <form class="signup" action="https://app.kit.com/forms/{KIT_FORM_ID}/subscriptions" method="post">
@@ -412,9 +475,15 @@ def guide_page():
   <div class="wrap article-head">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">The relocation guide</li></ol></nav>
     <p class="kicker">The full guide</p>
-    <h1>{GUIDE_NAME}</h1>
-    <p class="lead">Everything you need to move to Panama, in one download: a step-by-step plan from leaving home to your first year, the real costs, and the lawyers, doctors, brokers, movers and tradespeople we actually use, with their phone numbers.</p>
-    {buy}
+    <div class="sales-head">
+      <div>
+        <h1>{GUIDE_NAME}</h1>
+        <p class="lead">Everything you need to move to Panama, in one download: a step-by-step plan from leaving home to your first year, the real costs, and the lawyers, doctors, brokers, movers and tradespeople we actually use, with their phone numbers.</p>
+        <ul class="sales-facts"><li>49 sections</li><li>130+ pages</li><li>Every region</li><li>Instant PDF</li></ul>
+        {buy}
+      </div>
+      {guide_cover()}
+    </div>
   </div>
   <div class="wrap prose prose-narrow">
     <h2 id="why">Why a paid guide?</h2>
@@ -429,6 +498,19 @@ def guide_page():
   <div class="wrap">
     <h2 id="contents">What's inside</h2>
     <div class="checklist">{groups}</div>
+  </div>
+  <div class="wrap prose prose-narrow">
+    <h2 id="who">Who it's for</h2>
+    <ul>
+      <li>You're planning a move to Panama in the next year or two and want one plan to follow, not fifty browser tabs.</li>
+      <li>You want names and numbers you can call, not just "find a good lawyer".</li>
+      <li>You're still choosing between regions and want the honest trade-offs before a scouting trip.</li>
+    </ul>
+    <h2 id="guide-faq">Common questions</h2>
+    {"".join(f'<div class="faq-item"><h3>{q}</h3><p>{a}</p></div>' for q, a in GUIDE_FAQ)}
+    {buy}
+  </div>
+  <div class="wrap">
     <p class="small">Information checked in {LAST_CHECKED_HUMAN}. General information, not legal, tax, immigration or medical advice. Our team is affiliated with Panama Properties, a licensed Panamanian real estate brokerage; see our <a href="/about/#disclosure">disclosure</a>.</p>
   </div>
 </article>
@@ -436,7 +518,8 @@ def guide_page():
     schema = [{"@type": "WebPage", "@id": SITE_URL + GUIDE_PATH + "#webpage", "url": SITE_URL + GUIDE_PATH,
                "name": GUIDE_NAME, "isPartOf": {"@id": SITE_URL + "/#website"},
                "about": {"@type": "Country", "name": "Panama"}},
-              breadcrumb([("Home", "/"), ("The relocation guide", GUIDE_PATH)])]
+              breadcrumb([("Home", "/"), ("The relocation guide", GUIDE_PATH)]),
+              faq_schema(GUIDE_FAQ, GUIDE_PATH)]
     if GUIDE_BUY_URL and GUIDE_PRICE:
         schema.append({"@type": "Product", "@id": SITE_URL + GUIDE_PATH + "#product", "name": GUIDE_NAME,
                        "description": "Downloadable PDF guide to moving to Panama, with vetted local contacts in every region.",
@@ -485,7 +568,7 @@ def home_page():
       <p class="kicker">The practical guide to Panama</p>
       <h1>Moving to Panama, explained by people who live here</h1>
       <p class="lead">Residency, cost of living, healthcare, banking, pets and where to live, in plain English. Honest about the good and the hard parts, and checked against current rules.</p>
-      <p class="hero-actions"><a class="btn" href="/start-here/">Start here</a> <a class="btn btn-ghost" href="{GUIDE_PATH}">Get the full relocation guide</a></p>
+      <p class="hero-actions"><a class="btn" href="{GUIDE_PATH}">Get the relocation guide{(' &middot; ' + GUIDE_PRICE) if GUIDE_PRICE else ''}</a> <a class="btn btn-ghost" href="/start-here/">Start here, free</a></p>
     </div>
   </div>
 </section>
@@ -495,8 +578,23 @@ def home_page():
   <p>Panama uses the US dollar, has one of the region's more accessible retiree visas (the Pensionado, for a lifetime pension of about US$1,000 a month), and offers a choice of climates within a few hours' drive: hot cities and beaches, and cool mountain towns like Boquete. Most successful movers visit first, choose a region, pick a residency route with their own lawyer, arrange health insurance and banking early, and spend one to three weeks living in each area on their shortlist before buying.</p>
 </section>
 
+<section class="wrap guide-feature" aria-labelledby="gf-title">
+  {guide_cover()}
+  <div>
+    <p class="kicker">The full relocation guide</p>
+    <h2 id="gf-title">The whole move, in one download</h2>
+    <p>This website covers the basics for free. The guide is what we'd hand a friend who's serious about moving.</p>
+    <ul>
+      <li><strong>A step-by-step plan</strong> from twelve months out to your first year here.</li>
+      <li><strong>Real numbers:</strong> monthly budgets for city, beach and highland living, plus the cost of the move.</li>
+      <li><strong>The contacts we use</strong> in every region: lawyers, insurance broker, hospitals, movers, mechanics and tradespeople, with phone numbers.</li>
+    </ul>
+    <p class="guide-box-actions">{guide_cta()} <a href="{GUIDE_PATH}">See what's inside</a></p>
+  </div>
+</section>
+
 <section class="wrap guides" aria-labelledby="guides-title">
-  <h2 id="guides-title">The guides</h2>
+  <h2 id="guides-title">The free guides</h2>
   {cards}
 </section>
 
@@ -512,7 +610,6 @@ def home_page():
     </ul>
   </div>
 </section>
-{guide_box("home")}
 {cta_band()}
 """
     schema = [{"@type": "WebPage", "@id": SITE_URL + "/#webpage", "url": SITE_URL + "/",
@@ -558,6 +655,7 @@ def checklist_page():
     {groups}
     <p class="small">General information only. Your lawyer's document list for your residency route takes priority over this checklist.</p>
   </div>
+  {guide_box("free-checklist")}
 </article>
 """
     schema = [{
