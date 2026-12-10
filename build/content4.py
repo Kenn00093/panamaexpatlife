@@ -1,7 +1,7 @@
 """Third batch of guides (29 Nov 2026): more towns, comparisons, money/paperwork and daily life.
 Tokens like {ICI} are filled by content_new.py."""
 
-from content2 import CHECKLIST_LINE, STAY_SECTION
+from content2 import CHECKLIST_LINE, stay_section
 
 PAGES4 = [
 # ---------------------------------------------------------------- EL VALLE
@@ -31,7 +31,7 @@ PAGES4 = [
 
 <h2 id="getting-around">Getting around</h2>
 <p>A car makes life much easier; the road climbs from the Inter-American Highway. Compare rentals on {DISCOVERCARS} for a scouting trip, and see our <a href="/renting-a-car/">renting a car</a> guide. Comparing mountain towns? Read <a href="/living-in-boquete/">Boquete</a> and <a href="/living-in-david-and-volcan/">Volcán</a> too.</p>
-""" + STAY_SECTION,
+""" + stay_section("El Valle de Antón, Panama", "places to stay in El Valle"),
 "faq": [
 ("How far is El Valle de Antón from Panama City?",
  "About two hours by car, depending on traffic leaving the city. The Pacific beaches around Coronado are under an hour away."),
@@ -73,7 +73,7 @@ PAGES4 = [
 
 <h2 id="getting-around">Getting around</h2>
 <p>You'll want a car. Rent one in Panama City and drive down; compare prices on {DISCOVERCARS}.</p>
-""" + STAY_SECTION,
+""" + stay_section("Chitré, Panama", "places to stay in Chitré and Las Tablas"),
 "faq": [
 ("Is Chitré a good place for expats?",
  "For people who want city services, lower costs and authentic Panamanian life, and who speak or are learning Spanish, yes. It has only a small foreign community."),
@@ -112,7 +112,7 @@ PAGES4 = [
 
 <h2 id="getting-around">Getting around</h2>
 <p>A sturdy car is close to essential. Compare rentals on {DISCOVERCARS}, and cover a scouting trip with {SAFETYWING}.</p>
-""" + STAY_SECTION,
+""" + stay_section("Santa Catalina, Veraguas, Panama", "places to stay in Santa Catalina"),
 "faq": [
 ("Is Santa Catalina a good place to live?",
  "For surfers, divers and people who want a simple, remote coastal life, it can be. It is a hard fit for anyone who needs regular healthcare or city services nearby."),
@@ -156,7 +156,7 @@ PAGES4 = [
 
 <h2 id="visit">Try it first</h2>
 <p>Spend a few days on each island, including a weekday. For a first look, browse {GYG_CITY}, which include island trips. See also our <a href="/living-in-bocas-del-toro/">Bocas del Toro</a> guide for Caribbean island life.</p>
-""" + STAY_SECTION,
+""" + stay_section("Taboga, Panama", "places to stay on Taboga and Contadora"),
 "faq": [
 ("How long is the ferry to Taboga Island?",
  "About 30 minutes from the Amador Causeway in Panama City. Schedules vary by day and season, so check before you travel."),
