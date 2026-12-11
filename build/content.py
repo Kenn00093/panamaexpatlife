@@ -736,7 +736,7 @@ PAGES = [
 <ul>
   <li><strong>Confirm payment details by phone</strong> with someone you know, using a number you already have, never one from the email.</li>
   <li><strong>Be suspicious of any change</strong> to bank details sent by email, especially at the last minute.</li>
-  <li><strong>Send a small test payment first</strong> and confirm it arrived before sending the rest.</li>
+  <li><strong>Send a small test payment first</strong> and confirm it arrived before sending the rest.</li>  <li><strong>Protect your email and devices.</strong> Most wire fraud starts with a hacked inbox, so use two-step login, and consider scam and antivirus protection such as <a href="https://get.surfshark.net/aff_c?offer_id=2071&amp;aff_id=51789" rel="sponsored nofollow noopener" target="_blank">Surfshark Antivirus</a>.</li>
 </ul>
 
 <h2 id="everyday">Everyday money once you're here</h2>
@@ -782,7 +782,7 @@ PAGES = [
 <ul>
   <li><strong>Cities and larger towns</strong> generally have fibre or cable internet from the same two companies, fast enough for video calls and streaming.</li>
   <li><strong>Rural areas</strong> may have only slow wireless service or none at all. Starlink satellite internet is available in Panama and is a common fix where nothing else reaches.</li>
-  <li><strong>Streaming and banking from home:</strong> see <a href="/vpn-and-streaming/">VPNs, streaming and online banking</a>.</li>
+  <li><strong>Streaming and banking from home:</strong> many expats use a VPN such as <a href="https://get.surfshark.net/aff_c?offer_id=2065&amp;aff_id=51789" rel="sponsored nofollow noopener" target="_blank">Surfshark</a>; see <a href="/vpn-and-streaming/">VPNs, streaming and online banking</a>.</li>
   <li><strong>Test before you sign a lease.</strong> If you work online, run a speed test at the property at a busy time of day, and ask what happens during power cuts.</li>
 </ul>
 <p>Working remotely from Panama? See the <a href="/remote-work-visa/">remote-worker visa</a>. For bills and suppliers, see <a href="/electricity-and-utilities/">electricity and utilities</a>, and before you sign anything, our <a href="/renting-long-term/">long-term renting guide</a>.</p>

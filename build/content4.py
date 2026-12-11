@@ -872,6 +872,7 @@ PAGES4 = [
   <li>Check the owner is who they say they are; a lawyer can check the property at the Public Registry.</li>
   <li>Be wary of prices far below the area's norm and pressure to pay quickly.</li>
   <li>Pay by traceable bank transfer and get receipts.</li>
+  <li>Fake listing sites and copied ads are common; a browser tool such as {SURFSHARK_SCAM} flags known scam sites before you enter any details.</li>
 </ul>
 
 <h2 id="checks">Before you sign</h2>

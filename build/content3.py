@@ -514,7 +514,7 @@ PAGES3 = [
   <li>Make sure it works on your TV or streaming stick, or on your router, not just your phone.</li>
   <li>Test it with your bank and streaming apps during your scouting trip.</li>
 </ul>
-<p>{NORDVPN} is one widely used choice, with servers in the US, Canada and the UK and apps for phones, computers and most streaming devices.</p>
+<p>{SURFSHARK} and {NORDVPN} are two widely used choices, with servers in the US, Canada and the UK and apps for phones, computers and most streaming devices. Surfshark allows unlimited devices on one plan, which suits a household sharing one subscription.</p>
 
 <h2 id="internet">Internet in Panama</h2>
 <ul>
@@ -626,7 +626,7 @@ PAGES3 = [
   <li><strong>Insurance:</strong> {SAFETYWING} and {GENKI_TRAVELER} are built for remote workers and are common choices for the first months; for longer stays, compare international plans in our <a href="/expat-health-insurance/">health insurance</a> guide.</li>
   <li><strong>Data from day one:</strong> an eSIM from {AIRALO}, {SAILY} or {GIGSKY}.</li>
   <li><strong>Getting paid:</strong> {WISE_NOMAD} holds and converts several currencies with low fees.</li>
-  <li><strong>Internet:</strong> fibre is common in Panama City and larger towns; see <a href="/vpn-and-streaming/">VPNs and streaming</a> and <a href="/phones-and-internet/">phones and internet</a>.</li>
+  <li><strong>Internet:</strong> fibre is common in Panama City and larger towns. A VPN such as {SURFSHARK} keeps client work secure on café and coworking Wi-Fi; see <a href="/vpn-and-streaming/">VPNs and streaming</a> and <a href="/phones-and-internet/">phones and internet</a>.</li>
 </ul>
 
 <h2 id="where">Where remote workers base themselves</h2>
