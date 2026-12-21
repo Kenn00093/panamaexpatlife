@@ -80,6 +80,7 @@ NEW_HOOKS = {
     "residency-documents": "The guide names the immigration lawyers we use by region and lists the documents each residency route needs.",
     "learning-spanish": "The guide's settling-in chapters cover Spanish, culture and etiquette, and making friends in Panama.",
     "panama-drivers-licence": "The guide covers driving, Uber, buses and domestic flights, plus home and auto insurance.",
+    "getting-your-mail-in-panama": "The guide covers mail, shipping and keeping your affairs at home in order, step by step.",
     "vpn-and-streaming": "The guide covers phones, internet and utilities region by region, plus keeping your affairs at home in order.",
     "retiring-on-a-pension": "The guide has monthly budgets for city, beach and highland living, plus taxes, pensions and leaving home cleanly.",
     "remote-work-visa": "Thinking of staying longer? The guide covers residency routes, working and doing business in Panama, and taxes.",
