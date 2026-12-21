@@ -938,4 +938,62 @@ PAGES4 = [
 ],
 "related": ["hospitals-in-panama-city", "medicare-and-panama", "hiring-household-help"],
 },
+
+# ---------------------------------------------------------------- MAIL
+{
+"slug": "getting-your-mail-in-panama",
+"title": "Getting Your Mail in Panama: PO Boxes, Couriers and Virtual Mailboxes | Panama Expat Life",
+"h1": "Getting your mail in Panama",
+"kicker": "Getting your mail",
+"description": "Panama has no home mail delivery. How expats receive letters and parcels: post office boxes, general delivery, couriers, and a virtual mailbox for mail from home.",
+"lead": "Panama has no home mail delivery. Most expats use two systems: a post office box or a courier for things sent to Panama, and a virtual mailbox for bank, pension and tax letters from home. Set up the mailbox before you move.",
+"checked": "2026-12-21",
+"body": """
+<h2 id="local">Mail sent to Panama</h2>
+<p>The national post office, Correos de Panamá, holds mail at its branches until you collect it. Your options are:</p>
+<ul>
+  <li><strong>Post office box (<em>apartado postal</em>):</strong> about US$20 a year, or US$15 for retirees. Confirm the current fee at your local branch.</li>
+  <li><strong>General delivery (<em>entrega general</em>):</strong> letters are held under your name, so it must match your ID.</li>
+  <li><strong>Parcel services:</strong> local companies give you a US address for online shopping and bring the parcel to Panama. You pay the freight and any duty.</li>
+  <li><strong>International couriers:</strong> best for a passport, bank card or original document.</li>
+</ul>
+<p>Many homes have no street number. For couriers, write clear directions and a local phone number on the label.</p>
+
+<h2 id="virtual-mailbox">Letters from the US: use a virtual mailbox</h2>
+<p>{MAILBOX} gives you a US street address. Your letters go there instead of to your old home, and you read them online from Panama. You can have mail opened and scanned, forwarded anywhere in the world, or shredded.</p>
+<ul>
+<li><strong>Price:</strong> US$15 a month for up to 40 envelopes and 35 scanned pages, or US$25 for 100 envelopes and 80 pages. Junk mail doesn't count.</li>
+<li><strong>Forwarding:</strong> postage plus US$2 a shipment, by USPS, UPS or FedEx.</li>
+<li><strong>Cheques:</strong> they can be posted to your bank for deposit for US$4.95 each, plus postage.</li>
+</ul>
+<h3>Setting it up</h3>
+<ol>
+<li>Sign up at {MAILBOX} and choose your address.</li>
+<li>Fill in USPS Form 1583, which lets the company receive your mail. You need two forms of ID.</li>
+<li>Confirm your identity on a video call. You can do this from abroad, but it's easier before you leave.</li>
+<li>File a change of address with USPS, then update your bank, card companies and tax office.</li>
+</ol>
+<p>Ask your bank first whether it accepts a mailbox service as your address. Some want a home address on file as well.</p>
+<h2 id="not-american">If your mail isn't from the US</h2>
+<p>The address is in the US, so it only helps with mail sent there. For Canada, the UK, Australia and elsewhere, use your own post office's redirection service or a trusted relative, and switch every account you can to paperless.</p>
+
+<h2 id="checklist">Before you move</h2>
+<ul>
+  <li>List everyone who still posts you letters: banks, pensions, the tax office, insurers.</li>
+  <li>Switch what you can to paperless, then move the rest to your new address.</li>
+  <li>Test the mailbox with a letter or two before you leave.</li>
+  <li>Bring original residency papers with you. Don't have them posted.</li>
+</ul>
+<p>Some banks also flag logins from abroad; see our <a href="/vpn-and-streaming/">VPN guide</a>.</p>
+""",
+"faq": [
+("Does Panama have home mail delivery?",
+ "No. Letters are collected from a post office, either from a rented box or through general delivery."),
+("How do expats get US mail in Panama?",
+ "Many use a virtual mailbox: letters go to a US street address, and you read the scans online."),
+("How much does Traveling Mailbox cost?",
+ "Plans start at US$15 a month for up to 40 envelopes and 35 scanned pages."),
+],
+"related": ["moving", "vpn-and-streaming", "banks-in-panama-for-expats"],
+},
 ]

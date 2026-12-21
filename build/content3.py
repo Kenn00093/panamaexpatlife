@@ -494,10 +494,11 @@ PAGES3 = [
 # ---------------------------------------------------------------- VPN / STREAMING
 {
 "slug": "vpn-and-streaming",
-"title": "VPNs, US Streaming and Online Banking from Panama | Panama Expat Life",
+"title": "Why Expats in Panama Need a VPN: Banking and Streaming | Panama Expat Life",
 "h1": "VPNs, streaming and online banking from Panama",
 "kicker": "VPN and streaming",
 "description": "How expats in Panama keep watching home TV, use online banking without lockouts and stay secure on public Wi-Fi, plus what internet speeds to expect.",
+"checked": "2026-12-21",
 "lead": "Most streaming services show a different catalogue in Panama, and some banks, tax and government sites back home block or flag logins from abroad. Many expats use a reputable paid VPN to connect through their home country, which is legal in Panama, along with a reliable home internet connection. Fibre is common in Panama City and larger towns; in rural areas, Starlink or fixed wireless often fills the gap.",
 "body": """
 <h2 id="why">Why expats use a VPN</h2>
@@ -516,6 +517,19 @@ PAGES3 = [
 </ul>
 <p>{SURFSHARK} and {NORDVPN} are two widely used choices, with servers in the US, Canada and the UK and apps for phones, computers and most streaming devices. Surfshark allows unlimited devices on one plan, which suits a household sharing one subscription.</p>
 
+<h2 id="nordvpn">Why NordVPN suits life in Panama</h2>
+<p>If you want one simple recommendation, start with {NORDVPN}:</p>
+<ul>
+  <li>One account covers up to 10 devices.</li>
+  <li>It has servers in most countries, including the US, Canada and the UK, plus a Panama location.</li>
+  <li>There are apps for phones, computers and many TVs.</li>
+  <li>It has a 30-day money-back guarantee, so you can test it with your bank before you move.</li>
+</ul>
+<p>Install it on every device before you leave home, connect to a server in your home country, and check that your bank, email and streaming apps all work.</p>
+
+<h2 id="limits">What a VPN doesn't do</h2>
+<p>The US Federal Trade Commission says public Wi-Fi is now usually safe, because most websites encrypt your data. A VPN adds privacy on top, but it won't protect you from a scam site or a weak password. It doesn't change your obligations either: tell your bank you've moved if its terms require it.</p>
+
 <h2 id="internet">Internet in Panama</h2>
 <ul>
   <li><strong>Panama City and large towns:</strong> fibre from the main providers is widely available.</li>
@@ -525,7 +539,7 @@ PAGES3 = [
 <p>For mobile data, an eSIM such as {AIRALO} or {SAILY} works the moment you land; see our <a href="/phones-and-internet/">phones and internet</a> guide.</p>
 
 <h2 id="mail">Paperwork from home</h2>
-<p>Banks that won't let you log in from abroad often still post statements. {MAILBOX} scans your mail so you can read it from Panama. To move money home or to Panama, see <a href="/moving-money/">moving money</a>.</p>
+<p>Banks that won't let you log in from abroad often still post statements. {MAILBOX} scans your mail so you can read it from Panama; see <a href="/getting-your-mail-in-panama/">getting your mail in Panama</a>. To move money home or to Panama, see <a href="/moving-money/">moving money</a>.</p>
 """,
 "faq": [
 ("Is using a VPN legal in Panama?",
