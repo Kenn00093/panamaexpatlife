@@ -440,6 +440,7 @@ def guide_page():
     if GUIDE_BUY_URL and GUIDE_PRICE:
         schema.append({"@type": "Product", "@id": SITE_URL + GUIDE_PATH + "#product", "name": GUIDE_NAME,
                        "description": "Downloadable PDF guide to moving to Panama, with vetted local contacts in every region.",
+                       "image": [SITE_URL + "/relocation-guide-cover.png"],
                        "brand": {"@type": "Brand", "name": "Panama Expat Life"},
                        "offers": {"@type": "Offer", "price": GUIDE_PRICE.replace("US$", ""), "priceCurrency": "USD",
                                   "availability": "https://schema.org/InStock", "url": SITE_URL + GUIDE_PATH}})
