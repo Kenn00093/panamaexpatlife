@@ -43,7 +43,7 @@ PAGES3 = [
   <li><strong>Panama</strong> tends to suit people who want the US dollar, permanent residency from day one, Pensionado discounts and easy flights home.</li>
   <li><strong>Costa Rica</strong> tends to suit people drawn to its national parks and eco-tourism culture and who like the idea of a public health system.</li>
 </ul>
-<p>The best test is to visit both. Compare flights on {AVIASALES}, and cover the trip with {SAFETYWING}. Our <a href="/pros-and-cons-of-living-in-panama/">pros and cons of living in Panama</a> page is a good next read.</p>
+<p>The best test is to visit both. Compare flights on {AVIASALES} and places to stay in Panama on {BOOKING_PANAMA}, and cover the trip with {SAFETYWING} or {GENKI_TRAVELER}. Our <a href="/pros-and-cons-of-living-in-panama/">pros and cons of living in Panama</a> page is a good next read.</p>
 """,
 "faq": [
 ("Is it cheaper to retire in Panama or Costa Rica?",
@@ -191,7 +191,7 @@ PAGES3 = [
 <ul>
   <li>Register with your embassy: STEP for US citizens, Registration of Canadians Abroad for Canadians.</li>
   <li>Keep a copy of your passport and residency card on your phone.</li>
-  <li>Carry travel or health insurance with evacuation cover; for scouting trips, see {SAFETYWING} and our <a href="/travel-insurance/">travel insurance</a> guide.</li>
+  <li>Carry travel or health insurance with evacuation cover; for scouting trips, see {SAFETYWING}, {GENKI_TRAVELER} and our <a href="/travel-insurance/">travel insurance</a> guide.</li>
 </ul>
 """,
 "faq": [
@@ -426,6 +426,7 @@ PAGES3 = [
 
 <h2 id="online">Start online before you move</h2>
 <p>One-to-one lessons with a tutor fit around work and let you practise real conversations. {ITALKI} and {PREPLY} both let you choose a tutor by price, schedule and accent. Ask for a Latin American tutor and tell them you are moving to Panama, so you learn the words you will actually hear.</p>
+<p>If you would rather study on your own, {ROCKET} is a self-paced Latin American Spanish course with audio lessons and speaking practice. You pay once instead of every month, and you can try part of it free first. It also works well alongside a weekly tutor.</p>
 <p>A good rhythm is two or three short lessons a week, plus a little vocabulary practice every day.</p>
 
 <h2 id="in-panama">Keep going once you arrive</h2>
@@ -672,7 +673,7 @@ PAGES3 = [
   <li><strong>Transport:</strong> decide whether you need a car. Visitors can drive on a home licence for 90 days; see <a href="/panama-drivers-licence/">getting a driver's licence</a>.</li>
   <li><strong>Pets:</strong> finish home quarantine and register with a local vet. See <a href="/moving-to-panama-with-pets/">moving with pets</a>.</li>
   <li><strong>Community:</strong> join a local group, a class or volunteer work; it is the quickest way to learn how things really work.</li>
-  <li><strong>Spanish:</strong> book a few lessons with {ITALKI} or {PREPLY}. See <a href="/learning-spanish/">learning Spanish</a>.</li>
+  <li><strong>Spanish:</strong> book a few lessons with {ITALKI} or {PREPLY}, or study at your own pace with {ROCKET}. See <a href="/learning-spanish/">learning Spanish</a>.</li>
 </ul>
 
 <h2 id="dont">What not to rush</h2>

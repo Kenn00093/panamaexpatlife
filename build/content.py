@@ -64,9 +64,9 @@ PAGES = [
 <h2 id="scouting-trip">Planning your scouting trip</h2>
 <p>A scouting trip is research, not a holiday. Panama's dry season runs roughly from mid-December to April and the rainy season from May to November, so if you can, go in the one you expect to like less. A few habits make the trip far more useful:</p>
 <ul>
-  <li><strong>Split your time between regions.</strong> Two weeks is a sensible minimum. Spend several days in each of your shortlisted areas rather than day-tripping from one base. See <a href="/where-to-stay/">where to stay on your scouting trip</a> for the best base in each region.</li>
+  <li><strong>Split your time between regions.</strong> Two weeks is a sensible minimum. Spend several days in each of your shortlisted areas rather than day-tripping from one base. See <a href="/where-to-stay/">where to stay on your scouting trip</a> for the best base in each region, and compare places on """ + booking_link("Panama", "Booking.com") + """.</li>
   <li><strong>Rent a car once you leave Panama City.</strong> Buses link the main towns, but beach communities, highland villages and the Azuero Peninsula are much easier to compare with your own wheels. Visitors can drive on a valid foreign licence for up to 90 days; carry it with your passport, because police checkpoints are common. See <a href="/renting-a-car/">renting a car in Panama</a> for insurance, tolls and road tips.</li>
-  <li><strong>Get travel medical insurance.</strong> Your home health plan covers little or nothing in Panama. See <a href="/travel-insurance/">travel insurance for your scouting trip</a>.</li>
+  <li><strong>Get travel medical insurance.</strong> Your home health plan covers little or nothing in Panama. See <a href="/travel-insurance/">travel insurance for your scouting trip</a>; <a href="https://genki.world/products/traveler?with=panamaexpatlife" rel="sponsored nofollow noopener" target="_blank">Genki Traveler</a> is one option, sold monthly to people up to 69.</li>
   <li><strong>Have data from the moment you land.</strong> Setting up a travel eSIM such as <a href="https://airalo.tpx.lu/A0bmF3qo" rel="sponsored nofollow noopener" target="_blank">Airalo</a> before you fly means maps and messaging work as soon as you leave the airport. Buy a local SIM later if you stay. See <a href="/phones-and-internet/">phones and internet in Panama</a>.</li>
   <li><strong>Live an ordinary week.</strong> Do the grocery shop, find the nearest clinic and pharmacy, drive at rush hour and walk around after dark. A normal Tuesday tells you more than a viewpoint.</li>
   <li><strong>Talk to people who live there.</strong> Long-term renters, local business owners and expat groups will tell you what brochures leave out, from water and power cuts to the best time of year.</li>
@@ -78,7 +78,7 @@ PAGES = [
 <p>We're interviewing people who have made the move to every region of Panama, and adding their lessons here as we go. The themes that come up most often so far:</p>
 <ul>
   <li>Live in an area for a week or more before you buy. People who bought on a first holiday visit often wish they'd compared towns first.</li>
-  <li>Start Spanish lessons before you arrive, even an hour a week. An online tutor on <a href="https://www.italki.com/affshare?ref=af34599678" rel="sponsored nofollow noopener" target="_blank">italki</a> or <a href="https://preply.sjv.io/c/8337838/1987575/24422" rel="sponsored nofollow noopener" target="_blank">Preply</a> can be a Latin American teacher who knows the Spanish you will actually hear in Panama.</li>
+  <li>Start Spanish lessons before you arrive, even an hour a week. An online tutor on <a href="https://www.italki.com/affshare?ref=af34599678" rel="sponsored nofollow noopener" target="_blank">italki</a> or <a href="https://preply.sjv.io/c/8337838/1987575/24422" rel="sponsored nofollow noopener" target="_blank">Preply</a> can be a Latin American teacher who knows the Spanish you will actually hear in Panama. If you prefer to study alone, <a href="https://www.jdoqocy.com/click-101944202-12142566" rel="sponsored nofollow noopener" target="_blank">Rocket Spanish</a> is a self-paced Latin American Spanish course.</li>
   <li>Keep a home-country bank account and card open; local banking takes time.</li>
   <li>Build in buffer time for every government process.</li>
 </ul>
@@ -452,7 +452,7 @@ PAGES = [
 "lead": "Spend one to three weeks living in each area you're considering before you buy. When you do buy, foreigners can generally own property in Panama with the same rights as Panamanians, with some restrictions near borders and on certain coastal and island land. Always use your own independent lawyer to check the title, and know whether a property is titled land or rights-of-possession land.",
 "body": """
 <h2 id="scouting">Scout first: one to three weeks per area</h2>
-<p>The best way to choose where to buy is to live in each town on your shortlist for one to three weeks: shop where locals shop, drive the roads at rush hour, and see how it feels after dark. See <a href="/where-to-stay/">where to stay on your scouting trip</a>.</p>
+<p>The best way to choose where to buy is to live in each town on your shortlist for one to three weeks: shop where locals shop, drive the roads at rush hour, and see how it feels after dark. See <a href="/where-to-stay/">where to stay on your scouting trip</a>, and compare short stays on """ + booking_link("Panama", "Booking.com") + """.</p>
 
 <h2 id="renting">If you plan to rent long-term</h2>
 <p>Many of the best long-term rentals are never advertised online. Expat community groups, local property managers and word of mouth find more than websites do, especially outside Panama City. When you rent:</p>
@@ -822,6 +822,7 @@ PAGES = [
 <h2 id="entry">Entry rules</h2>
 <p>Canadian, US and UK citizens don't need a visa for a tourist visit. Bring a passport valid for at least six months beyond your stay and a return or onward ticket, and be ready to show you can support yourself during your visit. The length of stay you're allowed is set by immigration on arrival, so check your entry stamp. If you're bringing a pet, see <a href="/moving/">Moving</a>.</p>
 
+<p>Landing late? Compare hotels near the airport on """ + booking_link("Tocumen, Panama", "Booking.com") + """ and travel on the next day.</p>
 <h2 id="from-the-airport">Getting from Tocumen into the city</h2>
 <ul>
   <li><strong>Official airport taxis</strong> charge a fixed fare agreed before you set off, usually around $30 to $40 to the centre.</li>
@@ -869,7 +870,7 @@ CHECKLIST = [
 ("12 months before", [
   "Make a scouting trip of at least two weeks, ideally in the rainy season.",
   "Shortlist one or two regions.",
-  "Start Spanish lessons, even an hour a week, for example with an online tutor on <a href=\"https://www.italki.com/affshare?ref=af34599678\" rel=\"sponsored nofollow noopener\" target=\"_blank\">italki</a> or <a href=\"https://preply.sjv.io/c/8337838/1987575/24422\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Preply</a>.",
+  "Start Spanish lessons, even an hour a week, for example with an online tutor on <a href=\"https://www.italki.com/affshare?ref=af34599678\" rel=\"sponsored nofollow noopener\" target=\"_blank\">italki</a> or <a href=\"https://preply.sjv.io/c/8337838/1987575/24422\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Preply</a>, or a self-study course such as <a href=\"https://www.jdoqocy.com/click-101944202-12142566\" rel=\"sponsored nofollow noopener\" target=\"_blank\">Rocket Spanish</a>.",
   "Read up on the residency routes and decide which you might qualify for.",
 ]),
 ("9 months before", [

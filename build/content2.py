@@ -29,6 +29,7 @@ GENKI_NATIVE = aff("https://genki.world/products/native?with=panamaexpatlife", "
 CONTENEDOR = aff("https://contenedorpro.com/?ref=PEDASI", "ContenedorPro")
 ITALKI = aff("https://www.italki.com/affshare?ref=af34599678", "italki")
 PREPLY = aff("https://preply.sjv.io/c/8337838/1987575/24422", "Preply")
+ROCKET = aff("https://www.jdoqocy.com/click-101944202-12142566", "Rocket Spanish")
 MAILBOX = aff("https://travelingmailbox.com/?ref=3957", "Traveling Mailbox")
 SURFSHARK = aff("https://get.surfshark.net/aff_c?offer_id=2065&amp;aff_id=51789", "Surfshark")
 SURFSHARK_SCAM = aff("https://get.surfshark.net/aff_c?offer_id=2069&amp;aff_id=51789", "Surfshark's scam protection")
@@ -227,7 +228,7 @@ PAGES2 = [
 <ul>
   <li><strong>Distance.</strong> Panama City is a drive of several hours, and there are fewer flights than to David or Bocas.</li>
   <li><strong>Healthcare.</strong> Pedasí has a health centre and pharmacies; hospitals and private clinics are in Las Tablas and Chitré, and specialist care means the capital.</li>
-  <li><strong>Spanish matters.</strong> The expat community is small and friendly, but daily life runs in Spanish. See our <a href="/learning-spanish/">learning Spanish</a> guide.</li>
+  <li><strong>Spanish matters.</strong> The expat community is small and friendly, but daily life runs in Spanish. See our <a href="/learning-spanish/">learning Spanish</a> guide, or start at home with a self-study course such as {ROCKET}.</li>
   <li><strong>Heat and dry-season dust,</strong> and shops with a narrower range of imported goods.</li>
 </ul>
 
@@ -285,7 +286,7 @@ PAGES2 = [
 <p>Domestic flights from Panama City's Albrook airport take about an hour. By road, you drive or take a bus to Almirante and cross by water taxi. On the islands, water taxis are the main transport. Compare flights to Panama on {AVIASALES}, and see our <a href="/flying-to-panama/">flying to Panama</a> guide. For a few days of exploring before you decide, browse {GYG_BOCAS}.</p>
 
 <h2 id="insurance">Insurance matters more here</h2>
-<p>Because serious care means a flight, check that your health insurance covers medical evacuation within Panama. See our <a href="/expat-health-insurance/">expat health insurance</a> guide, and for scouting trips, our <a href="/travel-insurance/">travel insurance</a> guide.</p>
+<p>Because serious care means a flight, check that your health insurance covers medical evacuation within Panama. See our <a href="/expat-health-insurance/">expat health insurance</a> guide, and for scouting trips, our <a href="/travel-insurance/">travel insurance</a> guide or {GENKI_TRAVELER}, which is sold monthly to people up to 69.</p>
 """ + stay_section("Bocas del Toro, Panama", "places to stay on Isla Colón"),
 "faq": [
 ("Is Bocas del Toro a good place to live?",
