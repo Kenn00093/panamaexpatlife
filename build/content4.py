@@ -63,7 +63,7 @@ PAGES4 = [
 <h2 id="trade-offs">What takes adjusting to</h2>
 <ul>
   <li><strong>Heat.</strong> This is one of Panama's hottest, driest regions.</li>
-  <li><strong>Spanish.</strong> There is only a small foreign community, so daily life runs in Spanish. See <a href="/learning-spanish/">learning Spanish</a>.</li>
+  <li><strong>Spanish.</strong> There is only a small foreign community, so daily life runs in Spanish. See <a href="/learning-spanish/">learning Spanish</a>, or start at home with {ROCKET}.</li>
   <li><strong>Carnival.</strong> Las Tablas is wonderful and very loud for several days each year.</li>
   <li><strong>Distance.</strong> Panama City is a drive of several hours; Chitré also has domestic flights.</li>
 </ul>
@@ -111,7 +111,7 @@ PAGES4 = [
 </ul>
 
 <h2 id="getting-around">Getting around</h2>
-<p>A sturdy car is close to essential. Compare rentals on {DISCOVERCARS}, and cover a scouting trip with {SAFETYWING}.</p>
+<p>A sturdy car is close to essential. Compare rentals on {DISCOVERCARS}, and cover a scouting trip with {SAFETYWING} or {GENKI_TRAVELER}.</p>
 """ + stay_section("Santa Catalina, Veraguas, Panama", "places to stay in Santa Catalina"),
 "faq": [
 ("Is Santa Catalina a good place to live?",
@@ -245,7 +245,7 @@ PAGES4 = [
   <li><strong>Belize</strong> tends to suit people who want to live entirely in English, love the Caribbean and are comfortable with smaller-country healthcare.</li>
   <li><strong>Panama</strong> tends to suit people who want the US dollar, a lower retiree income bar, Pensionado discounts, bigger hospitals and a regional flight hub.</li>
 </ul>
-<p>Visit both before deciding. Compare flights on {AVIASALES}, and see our <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a> and <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a> comparisons.</p>
+<p>Visit both before deciding. Compare flights on {AVIASALES} and places to stay on {BOOKING_PANAMA}, and see our <a href="/panama-vs-costa-rica/">Panama vs Costa Rica</a> and <a href="/panama-vs-mexico-vs-ecuador/">Panama vs Mexico vs Ecuador</a> comparisons.</p>
 """,
 "faq": [
 ("Is it easier to retire in Belize or Panama?",
@@ -399,7 +399,7 @@ PAGES4 = [
 <p>CPP and OAS together can count towards the Pensionado visa's US$1,000 a month. See <a href="/retiring-on-a-pension/">retiring on a pension</a>.</p>
 
 <h2 id="health">Provincial health cover</h2>
-<p>Each province sets its own rules on how long you can be away. Once you move, plan on private cover in Panama from day one. See <a href="/expat-health-insurance/">expat health insurance</a>; {ICI} compares international plans.</p>
+<p>Each province sets its own rules on how long you can be away. Once you move, plan on private cover in Panama from day one. See <a href="/expat-health-insurance/">expat health insurance</a>; {ICI} compares international plans, and {GENKI_NATIVE} is one you can apply for online if you are 55 or younger.</p>
 
 <h2 id="banking">Banking and mail</h2>
 <ul>
@@ -642,7 +642,7 @@ PAGES4 = [
 <ul>
   <li>Ask neighbours and local expat groups for recommendations; see <a href="/making-friends-expat-community/">expat community</a>.</li>
   <li>Check references and agree a trial period.</li>
-  <li>Some Spanish helps a lot; see <a href="/learning-spanish/">learning Spanish</a>.</li>
+  <li>Some Spanish helps a lot; see <a href="/learning-spanish/">learning Spanish</a>, or start with a self-study course such as {ROCKET}.</li>
 </ul>
 
 <h2 id="care">Caregivers</h2>
@@ -728,7 +728,7 @@ PAGES4 = [
 </ul>
 
 <h2 id="panamanians">Making Panamanian friends</h2>
-<p>Spanish opens the door. Lessons with {ITALKI} or {PREPLY} before you arrive help a lot; see <a href="/learning-spanish/">learning Spanish</a>. Join local festivals and say yes to invitations.</p>
+<p>Spanish opens the door. Lessons with {ITALKI} or {PREPLY}, or a self-study course such as {ROCKET}, help a lot before you arrive; see <a href="/learning-spanish/">learning Spanish</a>. Join local festivals and say yes to invitations.</p>
 
 <h2 id="first-year">The first year</h2>
 <p>Many people find the first six months the hardest: setting up a home, paperwork and missing family. Expect it, build a routine and keep in touch with people at home. See <a href="/first-30-days/">your first 30 days</a> and <a href="/pros-and-cons-of-living-in-panama/">the pros and cons</a>.</p>
@@ -778,7 +778,7 @@ PAGES4 = [
   <li>Ask neighbours about flooding and road access in October.</li>
   <li>Check homes for damp and drainage. See <a href="/renting-long-term/">renting long-term</a>.</li>
 </ul>
-<p>Planning a scouting trip? Cover it with {SAFETYWING}, and see <a href="/boquete-vs-coronado/">Boquete vs Coronado</a> and <a href="/where-to-live/">where to live</a>.</p>
+<p>Planning a scouting trip? Cover it with {SAFETYWING} or {GENKI_TRAVELER}, and see <a href="/boquete-vs-coronado/">Boquete vs Coronado</a> and <a href="/where-to-live/">where to live</a>.</p>
 """,
 "faq": [
 ("When is the rainy season in Panama?",
@@ -816,7 +816,7 @@ PAGES4 = [
   <li>Hospitals often ask for a deposit or a card guarantee on admission.</li>
   <li>Pensionados get 15% off private hospital bills and 20% off doctors' fees; see <a href="/pensionado-discounts/">Pensionado discounts</a>.</li>
 </ul>
-<p>Compare plans in our <a href="/expat-health-insurance/">expat health insurance</a> guide; {ICI} compares international plans.</p>
+<p>Compare plans in our <a href="/expat-health-insurance/">expat health insurance</a> guide; {ICI} compares international plans, and {GENKI_NATIVE} is one you can apply for online if you are 55 or younger.</p>
 
 <h2 id="emergencies">Emergencies</h2>
 <ul>
