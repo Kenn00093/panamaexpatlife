@@ -82,7 +82,7 @@ def card_img(path):
     return (f'<img src="{i["card"]}" width="500" height="{round(500 * i["h"] / i["w"])}" alt="" loading="lazy" decoding="async">') if i else ""
 
 
-HERO_POS = {'/': '50% 60%', '/guides/getting-started/': '50% 45%', '/guides/where-to-live/': '50% 60%', '/guides/residency/': '50% 45%', '/guides/daily-life/': '50% 70%', '/guides/moving/': '50% 55%'}  # keeps the subject in frame on wide screens
+HERO_POS = {'/': '50% 40%', '/guides/money/': '50% 40%', '/guides/getting-started/': '50% 45%', '/guides/where-to-live/': '50% 60%', '/guides/residency/': '50% 45%', '/guides/daily-life/': '50% 70%', '/guides/moving/': '50% 55%'}  # keeps the subject in frame on wide screens
 
 
 def photo_hero(path, kicker, h1, lead="", extra="", cls=""):
