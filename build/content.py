@@ -707,7 +707,7 @@ PAGES = [
 <p>If your money is already in US dollars, sending it to Panama is a straightforward international wire, with fees at both ends and sometimes from an intermediary bank in between. If it's in Canadian dollars, pounds or euros, the exchange rate matters far more than the fee: a margin of a few percent on a large transfer can cost more than everything else combined.</p>
 
 <h2 id="options">Your options</h2>
-<table>
+<div class="table-wrap"><table>
   <caption>Ways to move money to Panama</caption>
   <thead><tr><th scope="col">Option</th><th scope="col">Good for</th><th scope="col">Watch for</th></tr></thead>
   <tbody>
@@ -716,7 +716,7 @@ PAGES = [
     <tr><th scope="row">ATM withdrawals</th><td>Day-to-day cash while you settle in</td><td>Fees from both banks and daily limits</td></tr>
     <tr><th scope="row">Credit card</th><td>Everyday spending in cities</td><td>Foreign transaction fees on many cards</td></tr>
   </tbody>
-</table>
+</table></div>
 <p>To see what a specialist service would charge, get a quote from <a href="https://wise.prf.hn/click/camref:1011l6uLWU/pubref:pel-moving-money" rel="sponsored nofollow noopener" target="_blank">Wise</a>: it shows the exchange rate, the fee and exactly how many US dollars will arrive before you send anything, so you can compare it with your bank's quote for the same amount. Check the transfer limits for your currency and let your lawyer or the receiving bank know the money is coming.</p>
 <!-- AFFILIATE: Xe link (Impact) once approved, "compare a specialist transfer service" -->
 
@@ -836,7 +836,7 @@ PAGES = [
 <p>Depending on the airline and route, passenger rules in Canada, the EU and the UK can entitle you to compensation for long delays, cancellations or being bumped from an overbooked flight, sometimes years after the trip. You can claim from the airline yourself for free. A claims service such as <a href="https://airhelp.tpx.lu/cc7eRN6U" rel="sponsored nofollow noopener" target="_blank">AirHelp</a> or <a href="https://compensair.tpx.lu/py7snf29" rel="sponsored nofollow noopener" target="_blank">Compensair</a> checks whether you qualify and handles the claim for a share of any payout. If you fly often, AirHelp's yearly memberships, <a href="https://airhelp.tpx.lu/fGgdu4aU" rel="sponsored nofollow noopener" target="_blank">AirHelp+ and TravelPass</a>, lower or remove that fee and pay set amounts for covered disruptions.</p>
 
 <h2 id="getting-around">Reaching the regions</h2>
-<table>
+<div class="table-wrap"><table>
   <caption>Getting from Panama City to the main regions</caption>
   <thead><tr><th scope="col">Region</th><th scope="col">Best way</th></tr></thead>
   <tbody>
@@ -846,7 +846,7 @@ PAGES = [
     <tr><th scope="row">Pedas&iacute; and the Azuero</th><td>Drive, about five hours; Chitr&eacute; has domestic flights</td></tr>
     <tr><th scope="row">Bocas del Toro</th><td>Fly from Albrook to Isla Col&oacute;n</td></tr>
   </tbody>
-</table>
+</table></div>
 <p>Arriving as a visitor first? Our sister site Panama Visitor Guide has a full <a href="https://panamavisitorguide.com/plan/tocumen-airport/">Tocumen Airport guide</a>, tips on <a href="https://panamavisitorguide.com/plan/flights-to-panama/">flights to Panama</a> and <a href="https://panamavisitorguide.com/plan/getting-around/">getting around Panama</a>.</p>
 """,
 "faq": [
