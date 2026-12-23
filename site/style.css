@@ -1,30 +1,32 @@
 /* Panama Expat Life: no JavaScript, no frameworks. */
 :root {
-  --paper: #f5efe3;
-  --paper-2: #ece3d1;
-  --card: #fffaf0;
-  --ink: #163430;
-  --ink-soft: #46605a;
-  --line: #d9ccb3;
-  --accent: #b9512a;
-  --accent-ink: #fff8ef;
-  --sun: #e9a23b;
-  --hill: #4f7d5c;
-  --sea: #2f7f88;
-  --sea-deep: #1f5d66;
+  --paper: #f8f6f1;
+  --paper-2: #eaf1ec;
+  --card: #ffffff;
+  --ink: #1f3a68;
+  --ink-body: #1f2f2c;
+  --ink-soft: #4d605c;
+  --line: #d9e2dc;
+  --accent: #c8323a;
+  --accent-ink: #ffffff;
+  --sun: #f2a93b;
+  --hill: #1e7a4f;
+  --sea: #2f6f9f;
+  --sea-deep: #1f3a68;
   --radius: 14px;
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --display: "Outfit", system-ui, sans-serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #12201d;
-    --paper-2: #182a26;
-    --card: #1b2f2a;
-    --ink: #eee6d6;
-    --ink-soft: #b5c2bb;
-    --line: #2f4741;
-    --accent: #e57e52;
+    --paper: #0f1a18;
+    --paper-2: #142320;
+    --card: #18302b;
+    --ink: #eef2fa;
+    --ink-body: #dfe5f1;
+    --ink-soft: #b4bfd3;
+    --line: #2e3c5a;
+    --accent: #f2867b;
     --accent-ink: #1a120d;
     --hill: #3f6b4c;
   }
@@ -35,7 +37,7 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--paper);
-  color: var(--ink);
+  color: var(--ink-body);
   font: 400 1.0625rem/1.65 var(--sans);
 }
 img, svg { max-width: 100%; height: auto; }
@@ -47,7 +49,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 16px; top: 12px; background: var(--card); padding: 8px 12px; z-index: 10; }
 
-h1, h2, h3 { font-family: var(--serif); font-weight: 650; line-height: 1.15; letter-spacing: -0.01em; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.2; color: var(--ink); }
 h1 { font-size: clamp(2.1rem, 4.5vw + 0.5rem, 3.6rem); margin: 0.2em 0 0.35em; }
 h2 { font-size: clamp(1.45rem, 1.6vw + 0.9rem, 2rem); margin: 2em 0 0.5em; }
 h3 { font-size: 1.2rem; margin: 1.4em 0 0.4em; }
@@ -61,8 +63,8 @@ h3 { font-size: 1.2rem; margin: 1.4em 0 0.4em; }
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); background: var(--paper); }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 14px 0; }
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: var(--serif); font-weight: 650; font-size: 1.25rem; }
-.brand em { font-style: italic; color: var(--accent); font-weight: 500; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.25rem; }
+.brand em { font-style: normal; color: var(--accent); }
 .brand-mark { width: 48px; height: 48px; }
 .nav { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; font-weight: 600; font-size: 0.95rem; }
 .nav a { color: var(--ink); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
@@ -103,7 +105,7 @@ h3 { font-size: 1.2rem; margin: 1.4em 0 0.4em; }
 }
 .card-link:hover { border-color: var(--accent); transform: translateY(-2px); }
 .card-kicker { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
-.card-title { font-family: var(--serif); font-weight: 650; font-size: 1.15rem; line-height: 1.25; }
+.card-title { font-family: var(--display); font-weight: 700; font-size: 1.15rem; line-height: 1.25; }
 .card-text { color: var(--ink-soft); font-size: 0.95rem; }
 
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
@@ -173,7 +175,7 @@ tbody th { font-weight: 700; }
 .site-footer { margin-top: 0; background: var(--paper-2); border-top: 1px solid var(--line); padding-top: 40px; font-size: 0.95rem; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
 @media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr; } }
-.footer-brand { font-family: var(--serif); font-weight: 650; font-size: 1.2rem; margin: 0 0 6px; }
+.footer-brand { font-family: var(--display); font-weight: 700; font-size: 1.2rem; margin: 0 0 6px; }
 .footer-head { font-weight: 700; margin: 0 0 8px; }
 .footer-links { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .footer-links a { color: var(--ink); }
@@ -186,7 +188,7 @@ tbody th { font-weight: 700; }
 .guide-box-inner { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: var(--radius); padding: 22px 26px; max-width: 760px; }
 .guide-box-inner p { margin: 0 0 10px; }
 .guide-box-inner p:last-child { margin-bottom: 0; }
-.guide-box-title { font-family: var(--serif); font-weight: 650; font-size: 1.35rem; line-height: 1.25; }
+.guide-box-title { font-family: var(--display); font-weight: 700; font-size: 1.35rem; line-height: 1.25; }
 .guide-soon { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 999px; background: var(--paper-2); color: var(--ink); letter-spacing: 0.04em; font-size: 0.72rem; }
 .check-group h3 { font-size: 1.2rem; margin: 18px 0 8px; }
 
@@ -203,20 +205,20 @@ tbody th { font-weight: 700; }
 
 /* ---------- Colour and photos (Dec 2026) ---------- */
 :root { --c: var(--sea); --ct: color-mix(in srgb, var(--c) 11%, var(--card)); --cs: var(--c); }
-[data-sec="getting-started"] { --c: #1f6670; }
-[data-sec="compare"] { --c: #6a5a9e; }
-[data-sec="where-to-live"] { --c: #3b6e47; }
-[data-sec="residency"] { --c: #b04a22; }
-[data-sec="money"] { --c: #85600c; }
-[data-sec="health"] { --c: #a83a52; }
-[data-sec="moving"] { --c: #2f6690; }
-[data-sec="daily-life"] { --c: #97497a; }
+[data-sec="getting-started"] { --c: #2f6f9f; }
+[data-sec="compare"] { --c: #c2562a; }
+[data-sec="where-to-live"] { --c: #7b4a9e; }
+[data-sec="residency"] { --c: #c8323a; }
+[data-sec="money"] { --c: #1e7a4f; }
+[data-sec="health"] { --c: #0f7478; }
+[data-sec="moving"] { --c: #9c5a08; }
+[data-sec="daily-life"] { --c: #b23a72; }
 @media (prefers-color-scheme: dark) { :root, [data-sec] { --cs: color-mix(in srgb, var(--c) 48%, #fff); --ct: color-mix(in srgb, var(--c) 30%, var(--card)); } }
 [data-sec] { --ct: color-mix(in srgb, var(--c) 11%, var(--card)); --cs: var(--c); }
 @media (prefers-color-scheme: dark) { [data-sec] { --cs: color-mix(in srgb, var(--c) 48%, #fff); --ct: color-mix(in srgb, var(--c) 30%, var(--card)); } }
 
 .site-header { border-bottom: 0; }
-.stripe { height: 6px; background: linear-gradient(90deg, #1f5d66 0 25%, #4f7d5c 25% 50%, #e9a23b 50% 75%, #b9512a 75%); }
+.stripe { height: 6px; background: linear-gradient(90deg, #1f3a68 0 25%, #2f78b4 25% 50%, #f2a93b 50% 75%, #c8323a 75%); }
 .nav a { border-bottom-width: 3px; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--c); }
 
@@ -232,7 +234,7 @@ tbody th { font-weight: 700; }
 .hero-photo .btn-ghost { background: rgba(255,255,255,0.14); border-color: #fff; color: #fff; }
 .photo-credit { position: absolute; right: 12px; bottom: 8px; margin: 0; font-size: 0.72rem; color: rgba(255,255,255,0.88); }
 .photo-credit a { color: inherit; }
-:root { --tag: #e9a23b; --accent-btn: #b9512a; }
+:root { --tag: #f2a93b; --accent-btn: #c8323a; }
 
 .hub-photo { min-height: 400px; }
 .hub-photo::after { background: linear-gradient(180deg, rgba(8,20,22,0) 30%, rgba(8,20,22,0.74) 100%); }

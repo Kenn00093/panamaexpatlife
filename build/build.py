@@ -68,7 +68,7 @@ for _line in open(os.path.join(os.path.dirname(__file__), "images.tsv"), encodin
     _p = _line.rstrip("\n").split("\t")
     if len(_p) == 7:
         IMAGES[_p[0]] = {"title": _p[1], "license": _p[2], "artist": _p[3], "w": int(_p[4]), "h": int(_p[5]), "alt": _p[6],
-                         "src": commons_thumb(_p[1], int(_p[4])), "card": commons_thumb(_p[1], 500), "big": commons_thumb(_p[1], 1920 if _p[0] != "/guides/health/" else 1280), "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(_p[1].replace(" ", "_"))}
+                         "src": commons_thumb(_p[1], int(_p[4])), "card": commons_thumb(_p[1], 500), "big": commons_thumb(_p[1], 1920), "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(_p[1].replace(" ", "_"))}
 
 
 def sec_of(path):
@@ -82,7 +82,7 @@ def card_img(path):
     return (f'<img src="{i["card"]}" width="500" height="{round(500 * i["h"] / i["w"])}" alt="" loading="lazy" decoding="async">') if i else ""
 
 
-HERO_POS = {'/': '50% 40%', '/guides/money/': '50% 40%', '/guides/getting-started/': '50% 45%', '/guides/where-to-live/': '50% 60%', '/guides/residency/': '50% 45%', '/guides/daily-life/': '50% 70%', '/guides/moving/': '50% 55%'}  # keeps the subject in frame on wide screens
+HERO_POS = {'/': '50% 55%', '/guides/getting-started/': '50% 32%', '/guides/compare/': '50% 55%', '/guides/where-to-live/': '50% 22%', '/guides/residency/': '50% 30%', '/guides/money/': '50% 70%', '/guides/health/': '50% 70%', '/guides/moving/': '50% 50%', '/guides/daily-life/': '50% 70%'}  # keeps the subject in frame on wide screens
 
 
 def photo_hero(path, kicker, h1, lead="", extra="", cls=""):
@@ -178,7 +178,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <meta property="og:locale" content="en_CA">
 <meta property="og:image" content="{og_image or SITE_URL + "/og-image.png"}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f5efe3">
+<meta name="theme-color" content="#1f3a68">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -186,7 +186,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <link rel="preconnect" href="https://upload.wikimedia.org">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700&display=swap">
 <link rel="stylesheet" href="/style.css?v={CSS_VERSION}">
 {schema_html}
 </head>
