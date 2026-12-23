@@ -5,6 +5,8 @@ answer engines download. Run:  python3 build/build.py
 """
 
 import html
+import os
+import urllib.parse
 import tracking
 import json
 import shutil
@@ -47,6 +49,75 @@ def page_date(p):
     return p.get("checked", LAST_CHECKED)
 
 
+LIC_URL = {"CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "CC BY 2.5": "https://creativecommons.org/licenses/by/2.5/",
+    "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 2.5 ca": "https://creativecommons.org/licenses/by-sa/2.5/ca/", "CC0": "https://creativecommons.org/publicdomain/zero/1.0/"}
+
+
+def commons_thumb(title, width=1280):
+    name = title.replace(" ", "_")
+    h = hashlib.md5(name.encode("utf-8")).hexdigest()
+    q = urllib.parse.quote(name)
+    suffix = ".jpg" if name.lower().endswith((".tif", ".tiff")) else ""
+    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{width}px-{q}{suffix}"
+
+
+IMAGES = {}
+for _line in open(os.path.join(os.path.dirname(__file__), "images.tsv"), encoding="utf-8"):
+    _p = _line.rstrip("\n").split("\t")
+    if len(_p) == 7:
+        IMAGES[_p[0]] = {"title": _p[1], "license": _p[2], "artist": _p[3], "w": int(_p[4]), "h": int(_p[5]), "alt": _p[6],
+                         "src": commons_thumb(_p[1], int(_p[4])), "card": commons_thumb(_p[1], 500), "big": commons_thumb(_p[1], 1920), "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(_p[1].replace(" ", "_"))}
+
+
+def sec_of(path):
+    """Topic key for a page, used for the section colours."""
+    slug = path.strip("/")
+    return slug.split("/")[1] if slug.startswith("guides/") else SECTION_OF.get(slug, "")
+
+
+def card_img(path):
+    i = IMAGES.get(path)
+    return (f'<img src="{i["card"]}" width="500" height="{round(500 * i["h"] / i["w"])}" alt="" loading="lazy" decoding="async">') if i else ""
+
+
+HERO_POS = {'/': '50% 55%', '/guides/getting-started/': '50% 32%', '/guides/compare/': '50% 55%', '/guides/where-to-live/': '50% 22%', '/guides/residency/': '50% 30%', '/guides/money/': '50% 70%', '/guides/health/': '50% 70%', '/guides/moving/': '50% 50%', '/guides/daily-life/': '50% 70%'}  # keeps the subject in frame on wide screens
+
+
+def photo_hero(path, kicker, h1, lead="", extra="", cls=""):
+    i = IMAGES[path]
+    lic = f'<a href="{LIC_URL[i["license"]]}" rel="license noopener" target="_blank">{i["license"]}</a>' if i["license"] in LIC_URL else i["license"]
+    lead_html = f'<p class="lead">{lead}</p>' if lead else ""
+    return f"""
+<section class="hero hero-photo {cls}">
+  <img src="{i["src"]}" srcset="{i["src"]} 1280w, {i["big"]} 1920w" sizes="100vw" width="{i["w"]}" height="{i["h"]}" alt="{html.escape(i["alt"])}" style="object-position:{HERO_POS.get(path, '50% 50%')}" fetchpriority="high" decoding="async">
+  <div class="wrap hero-inner">
+    <p class="kicker">{kicker}</p>
+    <h1>{h1}</h1>
+    {lead_html}{extra}
+  </div>
+  <p class="photo-credit">Photo: <a href="{i["page"]}" rel="noopener" target="_blank">{html.escape(i["artist"])}</a>, {lic}</p>
+</section>"""
+
+
+def figure_html(path):
+    i = IMAGES.get(path)
+    if not i:
+        return ""
+    lic = f'<a href="{LIC_URL[i["license"]]}" rel="license noopener" target="_blank">{i["license"]}</a>' if i["license"] in LIC_URL else i["license"]
+    return (f'<figure class="lead-photo"><img src="{i["src"]}" width="{i["w"]}" height="{i["h"]}" alt="{html.escape(i["alt"])}" fetchpriority="high" decoding="async">'
+            f'<figcaption>Photo: <a href="{i["page"]}" rel="noopener" target="_blank">{html.escape(i["artist"])}</a>, {lic}, via Wikimedia Commons</figcaption></figure>')
+
+
+def credits_html():
+    items = "".join(
+        f'<li><a href="{i["page"]}" rel="noopener" target="_blank">{html.escape(i["title"].rsplit(".", 1)[0])}</a> by {html.escape(i["artist"])}, '
+        + (f'<a href="{LIC_URL[i["license"]]}" rel="license noopener" target="_blank">{i["license"]}</a>' if i["license"] in LIC_URL else i["license"]) + "</li>"
+        for i in {v["title"]: v for v in IMAGES.values()}.values())
+    return f"<p>Every photo on this site is a freely licensed image from Wikimedia Commons. Photos are shown resized and may be cropped to fit. Thank you to the photographers.</p><ul class=\"credits\">{items}</ul>"
+
+
 def ld(obj):
     return ('<script type="application/ld+json">'
             + json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -81,7 +152,7 @@ def nav_html(current):
 
 
 def layout(*, path, title, description, body, current="", schema=None, og_type="website",
-           noindex=False):
+           noindex=False, og_image=None):
     url = SITE_URL + path
     robots = '<meta name="robots" content="noindex">' if noindex else \
         '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">'
@@ -105,21 +176,21 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="en_CA">
-<meta property="og:image" content="{SITE_URL}/og-image.png">
+<meta property="og:image" content="{og_image or SITE_URL + "/og-image.png"}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f5efe3">
+<meta name="theme-color" content="#1f3a68">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://upload.wikimedia.org">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700&display=swap">
 <link rel="stylesheet" href="/style.css?v={CSS_VERSION}">
 {schema_html}
 </head>
-<body>
+<body data-sec="{sec_of(path)}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -134,6 +205,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
     </nav>
   </div>
 </header>
+<div class="stripe" aria-hidden="true"></div>
 <main id="main">
 {body}
 </main>
@@ -164,6 +236,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
         <li><a href="/about/#disclosure">Disclosure</a></li>
         <li><a href="/about/#standards">Editorial standards</a></li>
         <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/photo-credits/">Photo credits</a></li>
       </ul>
     </div>
   </div>
@@ -193,18 +266,14 @@ def breadcrumb(items, path=None):
 def hub_page(key, title, intro, slugs):
     path = hub_path(key)
     cards = "".join(
-        f'<li><a class="card-link" href="/{s}/"><span class="card-kicker">{PAGE_BY_SLUG[s]["kicker"]}</span>'
+        f'<li><a class="card-link" data-sec="{SECTION_OF[s]}" href="/{s}/">{card_img("/" + s + "/")}<span class="card-kicker">{PAGE_BY_SLUG[s]["kicker"]}</span>'
         f'<span class="card-title">{PAGE_BY_SLUG[s]["h1"]}</span><span class="card-text">{PAGE_BY_SLUG[s]["description"]}</span></a></li>'
         for s in slugs)
     others = "".join(f'<li><a href="{hub_path(k)}">{t}</a></li>' for k, t, _, _ in SECTIONS if k != key)
     body = f"""
 <article class="article">
-  <div class="wrap article-head">
-    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">{title}</li></ol></nav>
-    <p class="kicker">Guides</p>
-    <h1>{title}</h1>
-    <p class="lead">{intro}</p>
-  </div>
+  {photo_hero(path, "Guides", title, intro, cls="hub-photo")}
+  <div class="wrap hub-crumbs"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">{title}</li></ol></nav></div>
   <section class="wrap guides" aria-label="{title} guides">
     <ul class="cards">{cards}</ul>
   </section>
@@ -226,7 +295,7 @@ def hub_page(key, title, intro, slugs):
         breadcrumb([("Home", "/"), (title, path)], path),
     ]
     return layout(path=path, title=f"{title}: Guides for Moving to Panama | {SITE_NAME}",
-                  description=intro, body=body, schema=schema)
+                  description=intro, body=body, schema=schema, og_image=IMAGES[path]["src"])
 
 
 def faq_schema(faq, path):
@@ -255,7 +324,7 @@ def section_page(p):
     faq_html = "".join(
         f'<div class="faq-item"><h3>{q}</h3><p>{a}</p></div>' for q, a in p["faq"])
     related = "".join(
-        f'<li><a class="card-link" href="/{s}/"><span class="card-kicker">{PAGE_BY_SLUG[s]["kicker"]}</span>'
+        f'<li><a class="card-link" data-sec="{SECTION_OF[s]}" href="/{s}/">{card_img("/" + s + "/")}<span class="card-kicker">{PAGE_BY_SLUG[s]["kicker"]}</span>'
         f'<span class="card-title">{PAGE_BY_SLUG[s]["h1"]}</span></a></li>'
         for s in p["related"])
     body = f"""
@@ -267,6 +336,7 @@ def section_page(p):
     <p class="lead">{p['lead']}</p>
     <p class="meta">By the Panama Expat Life team &middot; Last checked <time datetime="{checked}">{human_date(checked)}</time></p>
     {'<p class="small">Some links on this page are affiliate links.</p>' if 'rel="sponsored' in p['body'] else ''}
+    {figure_html(path)}
   </div>
   <div class="wrap article-grid">
     <aside class="toc" aria-label="On this page">
@@ -306,7 +376,7 @@ def section_page(p):
             "mainEntityOfPage": {"@id": SITE_URL + path + "#webpage"},
             "isPartOf": {"@id": SITE_URL + "/#website"},
             "articleSection": SECTION_TITLE[key],
-            "image": SITE_URL + "/og-image.png",
+            "image": IMAGES[path]["src"] if path in IMAGES else SITE_URL + "/og-image.png",
             "author": {"@id": SITE_URL + "/#organization"},
             "publisher": {"@id": SITE_URL + "/#organization"},
             "about": {"@type": "Country", "name": "Panama"},
@@ -318,7 +388,8 @@ def section_page(p):
         faq_schema(p["faq"], path),
     ]
     return layout(path=path, title=p["title"], description=p["description"], body=body,
-                  current=p["slug"], schema=schema, og_type="article")
+                  current=p["slug"], schema=schema, og_type="article",
+                  og_image=IMAGES[path]["src"] if path in IMAGES else None)
 
 
 def cta_band():
@@ -452,54 +523,27 @@ def guide_page():
 def home_page():
     def card(s):
         p = PAGE_BY_SLUG[s]
-        return (f'<li><a class="card-link" href="/{s}/"><span class="card-kicker">{p["kicker"]}</span>'
+        return (f'<li><a class="card-link" data-sec="{SECTION_OF[s]}" href="/{s}/">{card_img("/" + s + "/")}<span class="card-kicker">{p["kicker"]}</span>'
                 f'<span class="card-title">{p["h1"]}</span><span class="card-text">{p["description"]}</span></a></li>')
-    cards = "".join(
-        f'<h3 class="cards-group"><a href="{hub_path(k)}">{t}</a></h3><ul class="cards">'
-        + "".join(card(s) for s in slugs[:6]) + "</ul>"
-        + (f'<p class="more-link"><a href="{hub_path(k)}">All {len(slugs)} {t.lower()} guides &rarr;</a></p>' if len(slugs) > 6 else "")
+    groups = "".join(
+        f'<section class="band" data-sec="{k}" aria-labelledby="g-{k}"><div class="wrap"><h2 id="g-{k}"><a href="{hub_path(k)}">{t}</a></h2>'
+        f'<ul class="cards">' + "".join(card(s) for s in slugs[:6]) + "</ul>"
+        + (f'<p class="all"><a href="{hub_path(k)}">All {len(slugs)} {t.lower()} guides &rarr;</a></p>' if len(slugs) > 6 else "")
+        + "</div></section>"
         for k, t, _, slugs in SECTIONS)
-    def photo(pid, alt, label, credit, credit_url, first=False):
-        base = f"https://images.unsplash.com/{pid}?fm=jpg&q=70&fit=crop&crop=entropy&auto=format"
-        srcset = ", ".join(f"{base}&w={w}&h={round(w*0.62)} {w}w" for w in (640, 960, 1280))
-        prio = 'loading="eager" fetchpriority="high"' if first else 'loading="eager"'
-        return (f'<figure class="hero-photo"><img src="{base}&w=960&h=595" srcset="{srcset}" '
-                f'sizes="(max-width: 700px) 100vw, 50vw" width="960" height="595" alt="{alt}" {prio} decoding="async">'
-                f'<figcaption><span class="photo-label">{label}</span>'
-                f'<span class="photo-credit">Photo: <a href="{credit_url}" rel="noopener">{credit}</a> on Unsplash</span></figcaption></figure>')
 
-    photos = (
-        photo("photo-1587759301533-ae42d7065a80",
-              "The Panama City skyline at golden hour, framed by a palm tree",
-              "Panama City", "Fabrice Parchet", "https://unsplash.com/photos/KWEllBjrSVM", first=True)
-        + photo("photo-1517154868524-c6b5fbd62a1c",
-                "A wooden canoe on turquoise water off a palm-lined beach in the San Blas Islands, Panama",
-                "San Blas Islands", "Angel Silva", "https://unsplash.com/photos/V-uYocR8k8k"))
-
+    hero = photo_hero("/", 'The practical guide to Panama', 'Moving to Panama, explained by people who live here',
+                      'Residency, cost of living, healthcare, banking, pets and where to live, in plain English. Honest about the good and the hard parts, and checked against current rules.',
+                      f'<p class="hero-actions"><a class="btn" href="/start-here/">Start here</a> <a class="btn btn-ghost" href="{GUIDE_PATH}">Get the full relocation guide</a></p>')
     body = f"""
-<section class="hero-photos" aria-label="Panama City and a Panama beach">
-  {photos}
-</section>
-<section class="hero">
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <p class="kicker">The practical guide to Panama</p>
-      <h1>Moving to Panama, explained by people who live here</h1>
-      <p class="lead">Residency, cost of living, healthcare, banking, pets and where to live, in plain English. Honest about the good and the hard parts, and checked against current rules.</p>
-      <p class="hero-actions"><a class="btn" href="/start-here/">Start here</a> <a class="btn btn-ghost" href="{GUIDE_PATH}">Get the full relocation guide</a></p>
-    </div>
-  </div>
-</section>
+{hero}
 
 <section class="wrap answer" aria-labelledby="quick-title">
   <h2 id="quick-title">Moving to Panama in one paragraph</h2>
   <p>Panama uses the US dollar, has one of the region's more accessible retiree visas (the Pensionado, for a lifetime pension of about US$1,000 a month), and offers a choice of climates within a few hours' drive: hot cities and beaches, and cool mountain towns like Boquete. Most successful movers visit first, choose a region, pick a residency route with their own lawyer, arrange health insurance and banking early, and spend one to three weeks living in each area on their shortlist before buying.</p>
 </section>
 
-<section class="wrap guides" aria-labelledby="guides-title">
-  <h2 id="guides-title">The guides</h2>
-  {cards}
-</section>
+{groups}
 
 <section class="wrap regions-teaser" aria-labelledby="regions-title">
   <div class="split">
@@ -625,6 +669,8 @@ def privacy_page():
     <p>If you sign up for the checklist, your email address is stored by our email provider, Kit, and used only to send you the checklist and occasional new guides. Every email includes an unsubscribe link, and you can ask us to delete your details at any time.</p>
     <h2 id="logs">Server logs</h2>
     <p>Our hosting provider, Cloudflare, may keep standard technical logs (such as IP addresses) for security and performance.</p>
+    <h2 id="photos">Photos</h2>
+    <p>Photos on our guides are freely licensed images from Wikimedia Commons, credited under each photo and on our <a href="/photo-credits/">photo credits page</a>. They load from Wikimedia's servers, which may log standard technical data such as your IP address under the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener" target="_blank">Wikimedia privacy policy</a>.</p>
     <h2 id="links">Links to other sites</h2>
     <p>Partner and other external sites have their own privacy policies.</p>
   </div>
@@ -633,6 +679,20 @@ def privacy_page():
     return layout(path="/privacy/", title="Privacy Policy | Panama Expat Life",
                   description="How Panama Expat Life handles your information: no cookies or tracking, and email sign-ups held by Kit.",
                   body=body)
+
+
+def credits_page():
+    body = f"""
+<article class="article">
+  <div class="wrap article-head">
+    <p class="kicker">Photos</p>
+    <h1>Photo credits</h1>
+  </div>
+  <div class="wrap prose prose-narrow">{credits_html()}</div>
+</article>
+"""
+    return layout(path="/photo-credits/", title="Photo Credits | Panama Expat Life",
+                  description="Photographers and licences for the photos used on Panama Expat Life.", body=body)
 
 
 def not_found_page():
@@ -760,6 +820,7 @@ def main():
     write("free-checklist/index.html", checklist_page()); paths.append("/free-checklist/")
     write("about/index.html", about_page()); paths.append("/about/")
     write("privacy/index.html", privacy_page()); paths.append("/privacy/")
+    write("photo-credits/index.html", credits_page()); paths.append("/photo-credits/")
     write("404.html", not_found_page())
     write("sitemap.xml", sitemap(paths))
     write("robots.txt", ROBOTS)
