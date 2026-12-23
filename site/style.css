@@ -355,3 +355,6 @@ tbody tr:nth-child(even) { background: color-mix(in srgb, var(--c) 6%, transpare
 .guide-inline-kicker { color: var(--cs); }
 .toc-guide { border-top-color: var(--tag); }
 .cta-alt { color: #fff; }
+.brand { white-space: nowrap; }
+@media (min-width: 1201px) { .site-header .wrap { width: min(1240px, 100% - 48px); } .nav { flex-wrap: nowrap; } }
+@media (min-width: 701px) and (max-width: 1200px) { .header-inner { flex-wrap: wrap; } .site-header nav { order: 3; width: 100%; margin-left: 0; } }
