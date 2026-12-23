@@ -295,3 +295,5 @@ tbody tr:nth-child(even) { background: color-mix(in srgb, var(--c) 6%, transpare
 .faq-item { border-top-color: color-mix(in srgb, var(--c) 30%, var(--line)); }
 .hero-photo .hero-inner { display: block; }
 .hero-photo .lead { margin: 0; }
+/* Keep wide tables scrolling inside the page on phones */
+@media (max-width: 900px) { .article-grid { grid-template-columns: minmax(0, 1fr); } }
