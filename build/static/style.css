@@ -293,3 +293,5 @@ tbody tr:nth-child(even) { background: color-mix(in srgb, var(--c) 6%, transpare
 .band h2 a:hover { text-decoration: underline; }
 .regions-teaser { padding-top: 48px; }
 .faq-item { border-top-color: color-mix(in srgb, var(--c) 30%, var(--line)); }
+.hero-photo .hero-inner { display: block; }
+.hero-photo .lead { margin: 0; }
