@@ -464,7 +464,7 @@ def guide_page():
         + "".join(f"<li>{x}</li>" for x in items) + "</ul></section>"
         for i, (name, items) in enumerate(GUIDE_SECTIONS))
     if GUIDE_BUY_URL:
-        buy = f"""<div class="signup"><p><strong>Available now{(' for ' + GUIDE_PRICE) if GUIDE_PRICE else ''}.</strong> Instant PDF download after checkout.</p><p>{guide_cta()}</p></div>"""
+        buy = f"""<div class="signup"><p><strong>Available now{(' for ' + GUIDE_PRICE) if GUIDE_PRICE else ''}.</strong> Instant PDF download after checkout.</p><p>{guide_cta()}</p><p class="small">Refund policy: no refunds once the guide has been downloaded.</p></div>"""
     elif KIT_FORM_ID:
         buy = f"""
       <form class="signup" action="https://app.kit.com/forms/{KIT_FORM_ID}/subscriptions" method="post">
@@ -515,6 +515,11 @@ def guide_page():
                        "brand": {"@type": "Brand", "name": "Panama Expat Life"},
                        "offers": {"@type": "Offer", "price": GUIDE_PRICE.replace("US$", ""), "priceCurrency": "USD",
                                   "availability": "https://schema.org/InStock", "url": SITE_URL + GUIDE_PATH,
+                                  # Matches the refund line shown under the buy button.
+                                  "hasMerchantReturnPolicy": {
+                                      "@type": "MerchantReturnPolicy",
+                                      "applicableCountry": ["US", "CA", "GB"],
+                                      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"},
                                   # Instant PDF download, so delivery is free and takes no time.
                                   "shippingDetails": {
                                       "@type": "OfferShippingDetails",
